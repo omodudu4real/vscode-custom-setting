@@ -25,7 +25,7 @@
   border-width: 2px;
 }
 
-/* ---------- Animation definitions (defined once) ---------- */
+/* ---------- Animation definitions for border (defined once) ---------- */
 @property --angle {
   syntax: '<angle>';
   initial-value: 0deg;
@@ -36,6 +36,156 @@
   to {
     --angle: 360deg;
   }
+}
+
+/* ---------- Animation definitions for number (defined once) ---------- */
+@keyframes scaleSize {
+  0% {
+    transform: scale(0.75);
+  }
+
+  100% {
+    transform: scale(2) translateX(-3px);
+  }
+}
+
+/*------------ numberLine for dotEnv -------------- */
+.monaco-editor .line-numbers.dimmed-line-number,
+.monaco-editor .line-numbers {
+  font-weight: 600 !important;
+  font-size: 15px !important;
+  font-family: var(--tagFont) !important;
+  text-shadow: 0 0 7px currentColor !important;
+  transform: scale(1);
+  transition: all 10s linear;
+  color: var(--inverse_primary) !important;
+}
+
+.monaco-editor .line-numbers.active-line-number {
+  color: var(--primary) !important;
+}
+
+.monaco-editor .line-numbers.dimmed-line-number {
+  opacity: 0.67 !important;
+}
+
+.monaco-editor .margin-view-overlays .current-line,
+.line-numbers.active-line-number {
+  transform: scale(1.5) translateX(-3px);
+  animation: 0.2s ease-out scaleSize;
+  color: var(--primary) !important;
+  font-family: var(--tagFont) !important;
+}
+
+/* Change Cursor style */
+/* Editor's cursor   */
+/* note: this style is for line cursor type user, if you like the block style you can tweak this style  */
+.monaco-editor .cursor {
+  background-color: color-mix(
+    in srgb,
+    var(--primary) 50%,
+    transparent
+  ) !important;
+  border: 3px solid var(--primary) !important;
+  padding: 1px !important;
+  border-radius: 0px 26px !important;
+  box-shadow: 0 0 8px var(--primary) !important;
+  filter: drop-shadow(0 0 5px #3c3c50);
+}
+
+/* ---------- Extension ---------- */
+input[type='text'] {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-top: 2px solid var(--primary) !important;
+  border-bottom: 2px solid var(--inverse_primary) !important;
+  border-left: 2px solid var(--primary) !important;
+  border-right: 2px solid var(--inverse_primary) !important;
+  border-radius: 0px 16px !important;
+}
+
+gl-graph-preview-banner,
+gl-graph-health-banner {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-left: 2px solid var(--primary) !important;
+  border-right: 2px solid var(--inverse_primary) !important;
+  border-radius: 5px !important;
+}
+
+gl-graph-preview-banner {
+  border-top: 2px solid var(--primary) !important;
+}
+
+gl-graph-health-banner {
+  border-bottom: 2px solid var(--inverse_primary) !important;
+}
+
+gl-commit-graph .gl-graph__message,
+:host([icon='diff-multiple'])::before,
+:host([icon='settings-gear'])::before,
+code-icon::before,
+gl-commit-graph .gl-graph__changes-optin-hide {
+  color: var(--primary) !important;
+}
+
+gl-commit-graph .gl-graph__list-line2 .gl-graph__sha,
+gl-commit-graph .gl-graph__list-line2 .gl-graph__author,
+gl-commit-graph .gl-graph__placement-toggle-label,
+gl-commit-graph .gl-graph__list-line2 .gl-graph__list-date,
+gl-commit-graph .gl-graph__sha,
+:host([icon='chevron-right'])::before,
+gl-commit-graph .gl-graph__group-member ~ .gl-graph__header-label,
+:host([icon='settings-gear'])::before,
+:host([icon='git-commit'])::before,
+:host([icon='calendar'])::before,
+:host([icon='chevron-down'])::before,
+:host([icon='chevron-left'])::before,
+:host([icon='chevron-up'])::before,
+:host([icon='request-changes'])::before,
+:host([icon='account'])::before,
+:host([icon='gl-merge-target'])::before,
+:host([icon='*'])::before {
+  color: var(--primary) !important;
+  opacity: 0.63 !important;
+}
+
+gl-commit-graph .gl-graph__sticky-timeline,
+gl-commit-graph .gl-graph__waypoint {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-radius: 0px 10px !important;
+}
+
+gl-commit-graph .gl-graph__waypoint {
+  color: var(--primary) !important;
+}
+
+gl-commit-graph .gl-graph__placement-toggle,
+gl-commit-graph .gl-graph__changes-optin-button,
+gl-commit-graph .gl-graph__wip-branch-pill .gl-graph__ref-pill {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-radius: 0px 7px !important;
+}
+
+gl-commit-graph .gl-graph__changes-optin-button {
+  color: var(--primary) !important;
+  opacity: 1 !important;
+}
+
+gl-commit-graph .gl-graph__changes-optin {
+  border: 2px solid var(--primary) !important;
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-radius: 0px 16px !important;
+}
+
+gl-commit-graph
+  .gl-graph__viewport:not(:has(.gl-graph__tree:focus-within))
+  .gl-graph__row.is-selected {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
 }
 
 /* ---------- Header ---------- */
@@ -143,6 +293,56 @@ pre code {
   color: var(--primary) !important;
 }
 
+/* dotEnv extension */
+span.mtk4 {
+  font-family: var(--favFont) !important;
+}
+
+span.mtk5 {
+  font-family: var(--tagFont) !important;
+}
+
+span.mtk11 {
+  font-family: var(--favFont) !important;
+  font-size: 15px !important;
+  font-style: Italic !important;
+}
+
+div.lens button#toggle,
+div.lens span#status {
+  color: var(--primary) !important;
+  opacity: 0.7 !important;
+}
+
+div.lens button#toggle:hover {
+  position: relative !important;
+  color: var(--primary) !important;
+  opacity: 1 !important;
+}
+
+div.lens button#toggle:hover::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 3px;
+  border-radius: 99px !important ;
+  margin-left: 0px !important;
+  background-image: linear-gradient(
+    to right,
+    var(--primary) 38%,
+    var(--primary) 100%
+  ) !important;
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+}
+
+.monaco-editor .view-line .dotenv-mask {
+  border-radius: 0px 10px !important;
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+}
+
 /* ================================================================
    ANIMATED BORDER: img, video, svg, figure images
    ================================================================ */
@@ -150,11 +350,13 @@ a img,
 p img,
 figure img,
 li img,
-body img,
+body img:not([class='gl-graph__avatar']),
 video,
 .release-notes-highlights,
 pre,
-svg:not(button.code-block-copy-button svg) {
+svg:not(button.code-block-copy-button svg)
+  :not([class*='absolute right-2 top-1/2 transform -translate-y-1/2'])
+  :not([xmlns='http://www.w3.org/2000/svg']) {
   border: var(--bw, 4px) solid transparent !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background:
@@ -174,7 +376,7 @@ svg:not(button.code-block-copy-button svg) {
 a img,
 p img,
 li img,
-body img {
+body img:not([class='gl-graph__avatar']) {
   --bw: 3px;
   border-radius: 0px 16px !important;
 }
@@ -190,9 +392,7 @@ p img {
 /* images in figures (placed after p img so it wins) */
 figure img,
 li img,
-body img {
-  --bw: 2px;
-  border-radius: 0px 16px !important;
+body img:not([class='gl-graph__avatar']) {
   padding: 20px !important;
 }
 

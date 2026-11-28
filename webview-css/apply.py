@@ -44,6 +44,11 @@ js = """
 })();
 """ % json.dumps(css)
 
+CUSTOM_JS = os.path.join(BASE, "custom.js")
+if os.path.exists(CUSTOM_JS):
+    with open(CUSTOM_JS, encoding="utf-8") as f:
+        js += "\n(function () {\n" + f.read() + "\n})();\n"
+
 h = base64.b64encode(hashlib.sha256(js.encode()).digest()).decode()
 new = clean.replace("script-src 'sha256-", "script-src 'sha256-%s' 'sha256-" % h, 1)
 block = "<!--MYCSS-START hash=%s--><script>%s</script><!--MYCSS-END-->\n" % (h, js)

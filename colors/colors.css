@@ -3,112 +3,114 @@
 * Generated with Matugen
 */
 :root {
-  --favFont: 'Akaya Kanadaka';
-  --fav2Font: 'Cascadia Code';
-  /* --commentFont: 'Cartograph CF'; main comment font */
-  --fav3Font: 'Ampher';
-  --commentFont: 'Malthon DEMO';
-  --cursiveFont: 'Fira Code iScript';
-  --ligatureFont: 'Fira Code';
-  --tagFont: 'Courgette';
+    --favFont: 'Akaya Kanadaka';
+    --fav2Font: 'Cascadia Code';
+    --fav3Font: 'Ampher';
+    /* --commentFont: 'Cartograph CF'; main comment font */
+    --commentFont: 'Malthon DEMO';
+    --cursiveFont: 'Fira Code iScript';
+    --ligatureFont: 'Fira Code';
+    --tagFont: 'Courgette';
 
-  --background: #15130c;
 
-  --error: #ffb4ab;
+    --background: #111318;
 
-  --error_container: #93000a;
+    --error: #ffb4ab;
 
-  --inverse_on_surface: #333027;
+    --error_container: #93000a;
 
-  --inverse_primary: #6a5f11;
+    --inverse_on_surface: #2f3036;
 
-  --inverse_surface: #e8e2d4;
+    --inverse_primary: #445e91;
 
-  --on_background: #e8e2d4;
+    --inverse_surface: #e2e2e9;
 
-  --on_error: #690005;
+    --on_background: #e2e2e9;
 
-  --on_error_container: #ffdad6;
+    --on_error: #690005;
 
-  --on_primary: #383100;
+    --on_error_container: #ffdad6;
 
-  --on_primary_container: #f4e489;
+    --on_primary: #102f60;
 
-  --on_primary_fixed: #201c00;
+    --on_primary_container: #d8e2ff;
 
-  --on_primary_fixed_variant: #514700;
+    --on_primary_fixed: #001a41;
 
-  --on_secondary: #353117;
+    --on_primary_fixed_variant: #2b4678;
 
-  --on_secondary_container: #ece3bd;
+    --on_secondary: #293041;
 
-  --on_secondary_fixed: #201c05;
+    --on_secondary_container: #dbe2f9;
 
-  --on_secondary_fixed_variant: #4c472b;
+    --on_secondary_fixed: #141b2c;
 
-  --on_surface: #e8e2d4;
+    --on_secondary_fixed_variant: #3f4759;
 
-  --on_surface_variant: #ccc6b5;
+    --on_surface: #e2e2e9;
 
-  --on_tertiary: #123725;
+    --on_surface_variant: #c4c6d0;
 
-  --on_tertiary_container: #c3ecd1;
+    --on_tertiary: #402843;
 
-  --on_tertiary_fixed: #002112;
+    --on_tertiary_container: #fbd7fc;
 
-  --on_tertiary_fixed_variant: #2a4e3a;
+    --on_tertiary_fixed: #29132d;
 
-  --outline: #959180;
+    --on_tertiary_fixed_variant: #583e5b;
 
-  --outline_variant: #4a4739;
+    --outline: #8e9099;
 
-  --primary: #d7c770;
+    --outline_variant: #44474f;
 
-  --primary_container: #514700;
+    --primary: #adc6ff;
 
-  --primary_fixed: #f4e489;
+    --primary_container: #2b4678;
 
-  --primary_fixed_dim: #d7c770;
+    --primary_fixed: #d8e2ff;
 
-  --scrim: #000000;
+    --primary_fixed_dim: #adc6ff;
 
-  --secondary: #cfc7a2;
+    --scrim: #000000;
 
-  --secondary_container: #4c472b;
+    --secondary: #bfc6dc;
 
-  --secondary_fixed: #ece3bd;
+    --secondary_container: #3f4759;
 
-  --secondary_fixed_dim: #cfc7a2;
+    --secondary_fixed: #dbe2f9;
 
-  --shadow: #000000;
+    --secondary_fixed_dim: #bfc6dc;
 
-  --source_color: #7b7451;
+    --shadow: #000000;
 
-  --surface: #15130c;
+    --source_color: #4285f4;
 
-  --surface_bright: #3c3930;
+    --surface: #111318;
 
-  --surface_container: #222017;
+    --surface_bright: #37393e;
 
-  --surface_container_high: #2c2a21;
+    --surface_container: #1e1f25;
 
-  --surface_container_highest: #37352b;
+    --surface_container_high: #282a2f;
 
-  --surface_container_low: #1d1c13;
+    --surface_container_highest: #33353a;
 
-  --surface_container_lowest: #100e07;
+    --surface_container_low: #1a1b20;
 
-  --surface_dim: #15130c;
+    --surface_container_lowest: #0c0e13;
 
-  --surface_tint: #d7c770;
+    --surface_dim: #111318;
 
-  --surface_variant: #4a4739;
+    --surface_tint: #adc6ff;
 
-  --tertiary: #a8d0b6;
+    --surface_variant: #44474f;
 
-  --tertiary_container: #2a4e3a;
+    --tertiary: #debcdf;
 
-  --tertiary_fixed: #c3ecd1;
+    --tertiary_container: #583e5b;
 
-  --tertiary_fixed_dim: #a8d0b6;
+    --tertiary_fixed: #fbd7fc;
+
+    --tertiary_fixed_dim: #debcdf;
+
 }

@@ -42,13 +42,6 @@ window.addEventListener('DOMContentLoaded', () => {
     document
       .querySelectorAll('.notification-toast-container')
       .forEach(element => {
-        // Add custom div only once
-        if (!element.querySelector('.my-custom-div')) {
-          const customDiv = document.createElement('div');
-          customDiv.className = 'my-custom-div';
-
-          element.prepend(customDiv);
-        }
         const text = element.textContent || '';
         const shouldHide =
           text.includes(
@@ -106,16 +99,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Function: attach observer to watch show/hide state
   function setupObserver(commandDialog) {
-    if (!commandDialog.querySelector('.quick-input-widget-background')) {
-      const border = document.createElement('div');
-      border.className = 'quick-input-widget-border';
-
-      const background = document.createElement('div');
-      background.className = 'quick-input-widget-background';
-
-      commandDialog.prepend(background);
-      commandDialog.prepend(border);
-    }
     // Apply blur immediately if dialog is already visible
     if (commandDialog.style.display !== 'none') {
       runMyScript();

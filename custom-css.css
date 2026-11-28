@@ -66,6 +66,19 @@ feel free to change the color in the
 
 @import url('file:///home/omodudu/.VSC_customize/colors/colors.css');
 
+/* ---------- Animation definitions (defined once) ---------- */
+@property --angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes animatedBorder {
+  to {
+    --angle: 360deg;
+  }
+}
+
 /* Welcome Page Styling */
 .monaco-workbench .part.editor > .content .gettingStartedContainer h1,
 .monaco-workbench .part.editor > .content .gettingStartedContainer h2 {
@@ -455,11 +468,6 @@ div.monaco-tl-contents
   background-color: var(--inverse_primary) !important;
 }
 
-/* .monaco-list[class*='list_id_']:not(.drop-target):not(.dragging)
-  .monaco-list-row:hover:not(.selected):not(.focused) {
-  border-radius: 0px 36px !important;
-} */
-
 div.settings-toc-entry,
 div.setting-item-description,
 div.settings-group-title-label,
@@ -820,7 +828,6 @@ h2.feature__ttitle span {
 
 /* Notification Popup toast */
 div.notification-toast-container {
-  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   border: none !important;
   outline: none !important;
   margin-right: 10px !important;
@@ -828,7 +835,8 @@ div.notification-toast-container {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  background-color: transparent !important;
+  padding: 0px 0px 4px 0px !important;
+  border-radius: 0px 46px !important;
 }
 
 /* Notification Source  */
@@ -851,8 +859,7 @@ div.notification-toast-container {
 }
 
 div.notifications-list-container
-  div.monaco-list[class*='list_id_'].mouse-support.selection-none,
-.monaco-list[class*='list_id_'] .monaco-list-row.selected {
+  div.monaco-list[class*='list_id_'].mouse-support.selection-none {
   border-radius: 0px 46px !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
@@ -868,46 +875,6 @@ div.hover-row.hover-row-with-copy div.marker.hover-contents div > span {
   > .notification-toast
   .monaco-list-row {
   border-radius: 0px 26px !important;
-}
-
-div.notification-toast-container div.my-custom-div {
-  position: absolute;
-  height: 98%;
-  width: 98%;
-  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45);
-  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%);
-  border-radius: 0px 46px;
-}
-
-div.my-custom-div::before,
-div.my-custom-div::after {
-  content: '';
-  position: absolute;
-  height: 97%;
-  width: 99%;
-  left: -5px;
-  top: -5px;
-  z-index: -1;
-  border-radius: 0px 46px;
-  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
-  padding: 7px;
-  animation: 15s animatedBorder linear infinite !important;
-}
-
-div.my-custom-div::after {
-  background-image: conic-gradient(
-    from calc(var(--angle) + 180deg),
-    transparent 85%,
-    var(--inverse_primary)
-  );
-}
-
-div.my-custom-div::before {
-  background-image: conic-gradient(
-    from var(--angle),
-    transparent 85%,
-    var(--primary)
-  );
 }
 
 .notifications-toasts div[id^='list_id_'][id$='_0'].monaco-list-row {
@@ -2255,7 +2222,7 @@ span.action-label[aria-label$='Group']:not([aria-label='Switch Group']):not(
 }
 
 /* File Explorer Selected Item */
-.monaco-list.list_id_1 .monaco-list-row.selected {
+.monaco-list[class='list_id_*'] .monaco-list-row.selected {
   background-image: linear-gradient(#3c3c52 0%, #2a2b29 100%) !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.1) !important;
   border-radius: 0px 10px !important;
@@ -3267,6 +3234,12 @@ div[id='list_id_*'].monaco-list-row.selected {
   border-radius: 0px 10px !important;
 }
 
+.monaco-list[class*='list_id_'] .monaco-list-row.selected {
+  border-radius: 0px 10px !important;
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+}
+
 div.split-view-view.visible div.pane.horizontal div.pane-header {
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
@@ -3595,6 +3568,14 @@ div.view-lines.monaco-mouse-cursor-text[aria-hidden='true']
   font-family: var(--favFont) !important;
 }
 
+span.mtk4 {
+  font-family: var(--favFont) !important;
+}
+
+span.mtk5 {
+  font-family: var(--tagFont) !important;
+}
+
 .monaco-custom-toggle.action-label.codicon.codicon-preferences-ai-results,
 .monaco-custom-toggle.action-label.codicon.codicon-preferences-ai-results::before {
   color: var(--primary) !important;
@@ -3836,86 +3817,17 @@ div.icon-container {
   justify-content: center !important;
 }
 
-div.header div.extension-icon::before,
-div.header div.extension-icon::after {
-  content: '' !important;
-  display: block !important;
-  position: absolute !important;
-  height: 128px !important;
-  width: 128px !important;
-  border-radius: 0px 34px;
-  padding: 4px !important;
-  z-index: -1 !important;
-  animation: 15s animatedBorder linear infinite !important;
-}
-
-div.header div.extension-icon::after {
-  background-image: conic-gradient(
-    from var(--angle),
-    transparent 75%,
-    var(--primary)
-  );
-}
-
-div.header div.extension-icon::before {
-  background-image: conic-gradient(
-    from calc(var(--angle) + 180deg),
-    transparent 75%,
-    var(--inverse_primary)
-  );
-}
-
-/* Keyframe border definition */
-@keyframes animatedBorder {
-  from {
-    --angle: 0deg;
-  }
-  to {
-    --angle: 360deg;
-  }
-}
-
-@property --angle {
-  syntax: '<angle>';
-  initial-value: 0deg;
-  inherits: false;
-}
-
 div.header div.extension-icon img.icon {
   height: 120px !important;
   width: 110px !important;
   margin: auto !important;
 }
 
-/* Command Palette */
-.quick-input-widget {
-  background-color: transparent !important;
-  border: none !important;
-  border-radius: 0px 45px !important;
-  padding: 15px 15px 23px 15px !important;
-}
-
-.quick-input-widget-background {
-  position: absolute !important;
-  transform: translateY(-50%) !important;
-  top: 50% !important;
-  right: 4px !important;
-  width: 98.4% !important;
-  height: 98% !important;
-  background-image: linear-gradient(#3c3c50 0%, #3c3c50 100%) !important;
-  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.35) !important;
-  backdrop-filter: blur(10px) !important;
-  border-radius: 0px 45px !important;
-}
-
 /* extension image icon */
 div.extension-list-item div.icon-container div.extension-icon img,
 .codicon-extension-default-icon:before {
-  box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.1) !important;
-  backdrop-filter: blur(10px) !important;
-  border-radius: 4px 16px !important;
+  border-radius: 0px 16px !important;
   padding: 8px 9px 8px !important;
-  background: color-mix(in srgb, var(--primary) 25%, transparent) !important;
 }
 
 /* unknown extension image design */
@@ -4014,40 +3926,6 @@ div.monaco-scrollable-element div.monaco-list-rows {
 
 .codicon-chat-model-provider-copilot:before {
   color: var(--primary) !important;
-}
-
-.quick-input-widget-border {
-  position: absolute !important;
-  transform: translateY(-50%) !important;
-  left: 1px !important;
-  top: 50% !important;
-  width: 100% !important;
-  height: 100% !important;
-  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.35) !important;
-  backdrop-filter: blur(3px) !important;
-  border-radius: 0px 45px !important;
-  background-image: conic-gradient(
-    from var(--angle),
-    transparent 75%,
-    var(--primary)
-  );
-  animation: 30s animatedBorder linear infinite !important;
-}
-
-.quick-input-widget-border::before {
-  content: '' !important;
-  position: absolute !important;
-  left: 0px !important;
-  top: 0 !important;
-  background-image: conic-gradient(
-    from calc(var(--angle) + 180deg),
-    transparent 75%,
-    var(--inverse_primary)
-  );
-  height: 100% !important;
-  width: 100% !important;
-  border-radius: 0px 45px;
-  animation: 30s animatedBorder linear infinite !important;
 }
 
 div.header div.details div.title span.name {
@@ -5845,19 +5723,19 @@ span.mtk13.mtki {
   font-family: var(--favFont) !important;
 }
 
-span.mtk3,
 span.mtk18,
 span.mtk16 {
   font-family: var(--cursiveFont) !important;
   font-style: italic !important;
 }
 
-.monaco-editor.showUnused .squiggly-inline-unnecessary {
-  opacity: 0.529 !important;
+span.mtk3 {
+  font-family: var(--cursiveFont) !important;
+  color: #90a4ae !important;
 }
 
-span.mtk3 {
-  color: #90a4ae !important;
+.monaco-editor.showUnused .squiggly-inline-unnecessary {
+  opacity: 0.529 !important;
 }
 
 /* this will underline the !important css attribute in css,  function, const, let and symbols like the =, ===, ==, =>, <=, >= etc so for that i commented it out  */
@@ -6267,12 +6145,34 @@ div.context-view.monaco-component.bottom.left
   outline: none !important;
 }
 
+div.viewpane-filter-controls
+  div.monaco-toolbar
+  div.monaco-action-bar
+  ul.actions-container
+  li.action-item.menu-entry
+  div.monaco-dropdown
+  div.dropdown-label
+  a.action-label.codicon.codicon-filter {
+  transform: scale(1) !important;
+  border-radius: 5px 8px 2px 5px !important;
+  margin-top: 5px;
+}
+
 .ai-customization-management-editor
   .ai-customization-embedded-detail
   .embedded-detail-icon,
 .customization-discovery-card-icon.is-fallback,
 .customization-discovery-result-icon.is-fallback,
-.customization-discovery-card-icon {
+.customization-discovery-card-icon,
+.customization-discovery-result-icon,
+div.header div.extension-icon,
+.quick-input-widget,
+div.notification-toast-container,
+div.extension-list-item div.icon-container div.extension-icon img,
+div.extension-list-item
+  div.icon-container
+  div.extension-icon
+  .codicon-extension-default-icon:before {
   border: var(--bw, 4px) solid transparent !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background:
@@ -6285,27 +6185,52 @@ div.context-view.monaco-component.bottom.left
         var(--inverse_primary)
       )
       border-box !important;
-  animation: 15s animatedBorder linear infinite !important;
+  animation: 23s animatedBorder linear infinite !important;
+}
+
+.codicon-extension-default-icon:before {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+}
+
+/* Command Palette */
+.quick-input-widget {
+  --bw: 5px;
+  border-radius: 0px 45px !important;
+  padding: 15px 15px 23px 15px !important;
+  animation: 50s animatedBorder linear infinite !important;
+}
+
+.quick-input-widget::before {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
 }
 
 .ai-customization-management-editor
   .ai-customization-embedded-detail
   .embedded-detail-icon {
   padding: 10px !important;
-  --bw: 3px;
   border-radius: 0px 16px !important;
 }
 
 .customization-discovery-card-icon.is-fallback,
 .customization-discovery-result-icon.is-fallback,
-.customization-discovery-card-icon {
-  --bw: 3px;
+.customization-discovery-card-icon,
+.customization-discovery-result-icon {
   border-radius: 0px 10px !important;
 }
 
-.customization-discovery-card-icon img {
+.customization-discovery-card-icon img,
+.customization-discovery-result-icon img {
   transform: scale(0.7) !important;
 }
 .customization-discovery-card-icon {
   padding: 25px !important;
+}
+
+.monaco-workbench
+  .breadcrumbs-control.with-editor-type
+  > .breadcrumbs-editor-type
+  > .label {
+  color: var(--primary) !important;
 }
