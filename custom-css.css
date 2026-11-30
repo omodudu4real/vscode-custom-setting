@@ -3970,16 +3970,6 @@ a {
   color: var(--inverse_primary) !important;
 }
 
-.extension-editor
-  > .body
-  > .navbar
-  > .monaco-action-bar
-  > .actions-container
-  > .action-item
-  > .action-label.checked {
-  border-bottom: 2px solid var(--primary);
-}
-
 .monaco-editor .parameter-hints-widget.multiple {
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
@@ -6234,3 +6224,65 @@ div.extension-list-item
   > .label {
   color: var(--primary) !important;
 }
+
+.extension-editor > .body > .navbar {
+  position: relative !important;
+}
+
+.extension-editor > .body > .navbar::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 5px;
+  border-radius: 99px !important ;
+  margin-left: 0px !important;
+  background-image: linear-gradient(
+    to right,
+    var(--primary) 38%,
+    var(--inverse_primary) 100%
+  ) !important;
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+}
+
+.extension-editor
+  > .body
+  > .navbar
+  > .monaco-action-bar
+  > .actions-container
+  > .action-item
+  > .action-label.checked {
+  border-bottom: 2px solid var(--inverse_primary) !important;
+  border-radius: 8px !important;
+}
+
+.modern-ui.monaco-workbench .quick-input-titlebar {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-radius: 16px !important;
+  color: var(--primary) !important;
+}
+
+.quick-input-list .quick-input-list-entry.quick-input-list-separator-border {
+  border-top-width: 3px !important;
+  /* position: relative !important; */
+}
+
+/* .quick-input-list
+  .quick-input-list-entry.quick-input-list-separator-border::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 5px;
+  border-radius: 99px !important ;
+  margin-left: 0px !important;
+  background-image: linear-gradient(
+    to right,
+    var(--primary) 38%,
+    var(--inverse_primary) 100%
+  ) !important;
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+} */

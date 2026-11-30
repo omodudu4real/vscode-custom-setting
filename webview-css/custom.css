@@ -298,8 +298,13 @@ span.mtk4 {
   font-family: var(--favFont) !important;
 }
 
-span.mtk5 {
+span.mtk5,
+span.mtk7 {
   font-family: var(--tagFont) !important;
+}
+
+span.mtk7 {
+  color: #ce9178;
 }
 
 span.mtk11 {
