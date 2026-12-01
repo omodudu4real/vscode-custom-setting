@@ -359,6 +359,7 @@ body img:not([class='gl-graph__avatar']),
 video,
 .release-notes-highlights,
 pre,
+code a.codesetting svg,
 svg:not(button.code-block-copy-button svg)
   :not([class*='absolute right-2 top-1/2 transform -translate-y-1/2'])
   :not([xmlns='http://www.w3.org/2000/svg']) {
