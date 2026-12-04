@@ -217,6 +217,8 @@ Make it your own.
 - React Hooks Snippets
 - Jest
 - Docker
+- Container Tools
+- Docker DX
 - Rasi
 - Code Runner
 - Comment tagged templates
