@@ -294,6 +294,9 @@ p.showOnStartup
 
 .monaco-workbench.monaco-enable-motion
   .open-in-agents-titlebar-widget.expand-on-hover:hover
+  > .open-in-agents-titlebar-widget-label,
+.monaco-workbench.monaco-enable-motion
+  .open-in-agents-titlebar-widget
   > .open-in-agents-titlebar-widget-label {
   color: var(--primary) !important;
   font-family: var(--tagFont) !important;
