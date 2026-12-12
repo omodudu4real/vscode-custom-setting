@@ -275,6 +275,35 @@ p.showOnStartup
   > .content
   .gettingStartedContainer
   .gettingStartedSlideCategories
+  > .gettingStartedCategoriesContainer.welcome-sign-in-card-shown
+  > .footer
+  > .agents-banner {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-top: 4px solid var(--primary) !important;
+  border-bottom: 4px solid var(--inverse_primary) !important;
+  border-left: 4px solid var(--primary) !important;
+  border-right: 4px solid var(--inverse_primary) !important;
+}
+
+.monaco-workbench .open-in-agents-titlebar-widget:hover {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  padding: 3px !important;
+}
+
+.monaco-workbench.monaco-enable-motion
+  .open-in-agents-titlebar-widget.expand-on-hover:hover
+  > .open-in-agents-titlebar-widget-label {
+  color: var(--primary) !important;
+  font-family: var(--tagFont) !important;
+}
+
+.monaco-workbench
+  .part.editor
+  > .content
+  .gettingStartedContainer
+  .gettingStartedSlideCategories
   > .gettingStartedCategoriesContainer
   > .footer
   > .agents-banner
@@ -284,6 +313,15 @@ p.showOnStartup
   border-bottom: 4px solid var(--inverse_primary) !important;
   border-left: 4px solid var(--primary) !important;
   border-right: 4px solid var(--inverse_primary) !important;
+}
+
+.monaco-workbench
+  .part.editor
+  > .content
+  .gettingStartedContainer
+  .gettingStartedSlideCategories
+  .codicon:not(.icon-widget, .featured-icon, .hide-category-button) {
+  padding: 5px !important;
 }
 
 /* Welcome Page 2 styling */
@@ -6119,6 +6157,35 @@ div.context-view.monaco-component.bottom.left
   margin-left: 20px !important;
   border-radius: 0px 26px !important;
   padding: 5px !important;
+}
+
+.chat-input-notice.chat-input-notice-notification.severity-info {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-radius: 0px 16px !important;
+  margin-bottom: 9px !important;
+  border: 2px solid var(--primary) !important;
+}
+
+.chat-input-notification-widget .chat-input-notification-title,
+.welcome-sign-in-card-title {
+  color: var(--primary) !important;
+}
+
+.chat-input-notification-widget .chat-input-notification-description,
+.monaco-workbench
+  .part.editor
+  > .content
+  .gettingStartedContainer
+  .gettingStartedSlideCategories
+  > .gettingStartedCategoriesContainer.welcome-sign-in-card-shown
+  > .footer
+  > .agents-banner
+  .welcome-sign-in-card-benefits
+  > li {
+  color: var(--primary) !important;
+  opacity: 0.72 !important;
+  font-family: var(--tagFont) !important;
 }
 
 .customization-discovery-section.featured {

@@ -364,13 +364,13 @@
   "harper.linters.SentenceCapitalization": false,
   "harper.userDictPath": "/home/omodudu/.config/harper-ls/dictionary.txt",
 
-   "[shellscript]": {
+  "[shellscript]": {
     "editor.defaultFormatter": "foxundermoon.shell-format",
     "editor.formatOnSave": true,
     "editor.tabSize": 2,
     "editor.insertSpaces": true,
     "editor.detectIndentation": false
-  }
+  },
 
   "@azure.argTenant": "",
   "editor.linkedEditing": true,
@@ -512,7 +512,8 @@
   "editor.tabSize": 2,
   "vscode-pets.theme": "forest",
   "chat.viewSessions.orientation": "stacked",
-  "gitlens.graph.details.location": "auto"
+  "gitlens.graph.details.location": "auto",
+  "chat.unifiedAgentsBar.enabled": true
 
   // Commands for reference:
   // sudo chown -R $(whoami) "$(which code)"

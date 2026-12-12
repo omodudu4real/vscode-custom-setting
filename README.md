@@ -224,6 +224,7 @@ Make it your own.
 - Comment tagged templates
 - VScode-Styled-Component
 - Lit-Plugin
+- Shell Formatter
 
 ---
 
