@@ -6226,6 +6226,7 @@ div.viewpane-filter-controls
 .customization-discovery-card-icon,
 .customization-discovery-result-icon,
 div.header div.extension-icon,
+.agents-window-graphic-svg,
 .quick-input-widget,
 div.notification-toast-container,
 div.extension-list-item div.icon-container div.extension-icon img,
@@ -6246,6 +6247,12 @@ div.extension-list-item
       )
       border-box !important;
   animation: 23s animatedBorder linear infinite !important;
+}
+
+.agents-window-graphic-svg {
+  padding: 10px !important;
+  border-radius: 0px 26px !important;
+  margin-left: -12px !important;
 }
 
 .codicon-extension-default-icon:before {
@@ -6356,3 +6363,60 @@ div.extension-list-item
   ) !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
 } */
+
+.monaco-workbench
+  .part.editor
+  > .content
+  .gettingStartedContainer
+  .gettingStartedSlideCategories
+  > .gettingStartedCategoriesContainer[data-agents-window-graphic='banner']
+  > .agents-banner {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  padding: 36px !important;
+}
+
+.agents-window-graphic-badge,
+.monaco-workbench
+  .part.editor
+  > .content
+  .gettingStartedContainer
+  .gettingStartedSlideCategories
+  > .gettingStartedCategoriesContainer[data-agents-window-graphic='banner']
+  > .agents-banner
+  > .agents-banner-button {
+  box-shadow: 3px 12px 40px rgba(0, 0, 0, 0.81) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-top: 2px solid var(--primary) !important;
+  border-bottom: 2px solid var(--inverse_primary) !important;
+  border-left: 2px solid var(--primary) !important;
+  border-right: 2px solid var(--inverse_primary) !important;
+  color: var(--primary) !important;
+  outline: none !important;
+}
+
+.agents-window-graphic-badge {
+  border-radius: 0px 10px !important;
+}
+
+.monaco-workbench
+  .part.editor
+  > .content
+  .gettingStartedContainer
+  .gettingStartedSlideCategories
+  > .gettingStartedCategoriesContainer[data-agents-window-graphic='banner']
+  > .agents-banner
+  > .agents-banner-button {
+  border-radius: 0px 18px !important;
+}
+
+.agents-window-banner-description {
+  color: var(--primary) !important;
+  opacity: 0.78 !important;
+  font-family: var(--tagFont) !important;
+}
+
+.agents-window-banner-title,
+.agents-window-banner-eyebrow {
+  color: var(--primary) !important;
+}
