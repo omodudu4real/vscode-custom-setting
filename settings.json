@@ -77,10 +77,10 @@
   "es6-string-javascript.tag": ["js", "javascript", "code"],
 
   // Run ESLint + Prettier fixes on save
-  "editor.codeActionsOnSave": [
-    "source.fixAll.eslint",
-    "source.organizeImports"
-  ],
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "never"
+  },
 
   // BRACKETS & GUIDES Editor Settings
   "editor.matchBrackets": "never",
@@ -318,7 +318,6 @@
   "json.schemaDownload.enable": false,
   "liveServer.settings.donotVerifyTags": true,
   "workbench.secondarySideBar.defaultVisibility": "visible",
-  "chat.agent.enabled": false,
 
   "symbols.hidesExplorerArrows": false,
   "window.menuStyle": "custom",
@@ -489,12 +488,6 @@
         "settings": {
           "fontStyle": ""
         }
-      },
-      {
-        "scope": "keyword.other.dotenv",
-        "settings": {
-          "foreground": "#FF000000"
-        }
       }
     ]
   },
@@ -513,7 +506,9 @@
   "vscode-pets.theme": "forest",
   "chat.viewSessions.orientation": "stacked",
   "gitlens.graph.details.location": "auto",
-  "chat.unifiedAgentsBar.enabled": true
+  "chat.unifiedAgentsBar.enabled": true,
+  "redhat.telemetry.enabled": true,
+  "terminal.integrated.initialHint": false
 
   // Commands for reference:
   // sudo chown -R $(whoami) "$(which code)"
