@@ -6437,3 +6437,10 @@ div.extension-list-item
   color: var(--primary) !important;
   opacity: 0.81 !important;
 }
+
+.action-item.primary > .action-label {
+  border-radius: 0px 12px !important;
+  color: var(--primary) !important;
+  background: linear-gradient(135deg, #50516a 0%, #3c3d54 100%) !important;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3) !important;
+}

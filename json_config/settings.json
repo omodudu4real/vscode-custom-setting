@@ -83,8 +83,11 @@
     "source.organizeImports": "never",
     "source.action.useSortedKeys.biome": "explicit",
     "source.action.useSortedInterfaceMembers.biome": "explicit",
-    "source.action.useSortedEnumMembers.biome": "explicit"
+    "source.action.useSortedEnumMembers.biome": "explicit",
+    "source.fixAll.biome": "explicit"
   },
+
+  "editor.formatOnSave": true,
 
   // BRACKETS & GUIDES Editor Settings
   "editor.matchBrackets": "never",
@@ -379,7 +382,6 @@
   "@azure.argTenant": "",
   "editor.linkedEditing": true,
   "editor.codeActions.triggerOnFocusChange": true,
-  "editor.formatOnSave": true,
   "go.toolsManagement.autoUpdate": true,
   "js/ts.experimental.useTsgo": true,
 
@@ -524,7 +526,7 @@
 
   // json sorter
   "sortJSON.contextMenu": {
-    // "sortJSON": true,
+    "sortJSON": true,
     "sortJSONAlphaNum": false,
     "sortJSONAlphaNumReverse": false,
     "sortJSONKeyLength": false,
@@ -537,7 +539,7 @@
   },
 
   "[jsonc]": {
-    "editor.formatOnSave": false,
+    "editor.formatOnSave": true,
     "editor.insertSpaces": true,
     "editor.tabSize": 2
   },
