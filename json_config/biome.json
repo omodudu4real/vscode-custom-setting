@@ -1,0 +1,43 @@
+{
+  "assist": {
+    "actions": {
+      "source": {
+        "useSortedEnumMembers": "on",
+        "useSortedInterfaceMembers": "on",
+        "useSortedKeys": "on"
+      }
+    },
+    "enabled": true
+  },
+  "linter": {
+    "rules": {
+      "complexity": {
+        "noImportantStyles": "off",
+        "noUselessEscapeInRegex": "off"
+      },
+      "style": {
+        "noDescendingSpecificity": "off"
+      },
+      "suspicious": {
+        "noDebugger": "off"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "assist": {
+        "actions": {
+          "source": {
+            "useSortedKeys": "off"
+          }
+        }
+      },
+      "includes": [
+        "**/package.json",
+        "**/tsconfig*.json",
+        "**/.vscode/*.json",
+        "**/Code/User/*.json"
+      ]
+    }
+  ]
+}
