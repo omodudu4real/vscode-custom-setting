@@ -492,6 +492,35 @@
     ]
   },
 
+  // js/ts sorter setting
+  "tsImportSorter.configuration.autoFormat": "onSave",
+  "tsImportSorter.configuration.formatExports": true,
+  "tsImportSorter.configuration.exclude": ["node_modules"],
+  "tsImportSorter.configuration.excludeGlob": ["**/dist/**", "**/build/**"],
+  "tsImportSorter.configuration.sortImportsBy": "paths",
+  "tsImportSorter.configuration.groupRules": ["^node:", "^[@]", "^[.]"],
+  "tsImportSorter.configuration.sortRules": {
+    "paths": ["_", "aA"],
+    "names": ["_", "aA"]
+  },
+  "tsImportSorter.configuration.keepUnused": [".*"],
+
+  "tsImportSorter.configuration.wrappingStyle": {
+    "maxBindingNamesPerLine": 0,
+    "maxDefaultAndBindingNamesPerLine": 0,
+    "maxExportNamesPerLine": 0,
+    "maxNamesPerWrappedLine": 0,
+    "ignoreComments": false
+  },
+
+  "tsImportSorter.configuration.emptyLinesBetweenGroups": 1,
+  "tsImportSorter.configuration.emptyLinesAfterAllImports": 1,
+
+  "tsImportSorter.configuration.removeLastSlashInPath": false,
+  "tsImportSorter.configuration.removeLastIndexInPath": false,
+
+  "tsImportSorter.configuration.development.enableDebug": false,
+
   // CUSTOM CSS AND SCRIPTS SETTINGS FOR VSCODE
   "vscode_custom_css.imports": [
     "file:///home/omodudu/.VSC_customize/custom-css.css",

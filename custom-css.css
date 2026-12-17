@@ -6147,6 +6147,11 @@ div.context-view.monaco-component.bottom.left
   padding: 7px !important;
 }
 
+.settings-editor.no-results > .settings-body > .no-results-message {
+  color: var(--primary) !important;
+  opacity: 0.8 !important;
+}
+
 /* Ctrl + shift + Period */
 div.context-view.monaco-component.bottom.left
   div.monaco-breadcrumbs-picker.show-file-icons

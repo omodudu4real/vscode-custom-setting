@@ -225,6 +225,7 @@ Make it your own.
 - VScode-Styled-Component
 - Lit-Plugin
 - Shell Formatter
+- JS/TS import sorter
 
 ---
 
