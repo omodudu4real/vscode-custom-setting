@@ -226,6 +226,8 @@ Make it your own.
 - Lit-Plugin
 - Shell Formatter
 - JS/TS import sorter
+- Sort JSON Object
+- Object Sort Alphabetical by ozJSEY
 
 ---
 

@@ -24,11 +24,11 @@
   // LANGUAGE FORMATTERS
   "[css]": {
     "biome.enabled": false,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.codeActionsOnSave": {
       "source.fixAll.biome": "never",
       "source.organizeImports.biome": "never"
-    }
+    },
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
@@ -52,8 +52,8 @@
   "prettier.jsxSingleQuote": true,
 
   "editor.quickSuggestions": {
-    "other": true,
     "comments": false,
+    "other": true,
     "strings": true
   },
 
@@ -79,6 +79,7 @@
   // Run ESLint + Prettier fixes on save
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit",
+    "source.fixAll.sortJSON": "explicit",
     "source.organizeImports": "never"
   },
 
@@ -137,6 +138,7 @@
   "editor.cursorWidth": 4,
   "editor.cursorBlinking": "expand",
   "editor.cursorSmoothCaretAnimation": "on",
+
   // WHITESPACE
   "editor.renderWhitespace": "all",
   "files.trimTrailingWhitespace": true,
@@ -145,14 +147,14 @@
 
   // FILE ASSOCIATIONS
   "files.associations": {
-    "flake.lock": "json",
+    ".env*": "dotenv",
     "*.css": "css",
+    "*.html": "html",
     "*.js": "javascript",
     "*.jsx": "javascriptreact",
     "*.ts": "typescript",
     "*.tsx": "typescriptreact",
-    "*.html": "html",
-    ".env*": "dotenv"
+    "flake.lock": "json"
   },
 
   // GIT
@@ -192,33 +194,24 @@
   "editor.snippetSuggestions": "top",
 
   "files.exclude": {
-    "**/.git": false,
-    "**/.svn": true,
-    "**/.hg": true,
     "**/.DS_Store": true,
+    "**/.git": false,
+    "**/.hg": true,
+    "**/.svn": true,
     "**/Thumbs.db": true
   },
 
   // Emoji Enabler:: emojisense
   "emojisense.languages": {
-    "plaintext": {
-      "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false
-    },
-    "scminput": true,
-    "javascript.validate.enable": false,
-
     "abap": true,
-
     "bat": true,
-
     "bibtex": true,
+
+    "c": true,
 
     "clojure": true,
 
     "coffeescript": true,
-
-    "c": true,
 
     "cpp": true,
 
@@ -246,9 +239,13 @@
 
     "ini": true,
 
+    "jade": true,
+
     "java": true,
 
     "javascript": true,
+
+    "javascript.validate.enable": false,
 
     "javascriptreact": true,
 
@@ -274,9 +271,12 @@
 
     "php": true,
 
-    "powershell": true,
+    "plaintext": {
+      "markupCompletionsEnabled": false,
+      "emojiDecoratorsEnabled": false
+    },
 
-    "jade": true,
+    "powershell": true,
 
     "python": true,
 
@@ -288,9 +288,11 @@
 
     "rust": true,
 
-    "scss": true,
-
     "sass": true,
+
+    "scminput": true,
+
+    "scss": true,
 
     "shaderlab": true,
 
@@ -300,11 +302,11 @@
 
     "swift": true,
 
+    "tex": true,
+
     "typescript": true,
 
     "typescriptreact": true,
-
-    "tex": true,
 
     "vb": true,
 
@@ -338,23 +340,23 @@
   "github.copilot.nextEditSuggestions.enabled": true,
   "github.copilot.enable": {
     "*": false,
-    "plaintext": false,
+    "css": false,
     "markdown": false,
-    "scminput": false,
-    "css": false
+    "plaintext": false,
+    "scminput": false
   },
 
   "explorer.confirmDelete": true,
   "explorer.confirmDragAndDrop": false,
   "json.schemaDownload.trustedDomains": {
-    "https://schemastore.azurewebsites.net/": true,
-    "https://raw.githubusercontent.com/microsoft/vscode/": true,
-    "https://raw.githubusercontent.com/devcontainers/spec/": true,
-    "https://www.schemastore.org/": true,
-    "https://json.schemastore.org/": true,
-    "https://json-schema.org/": true,
+    "https://biomejs.dev": true,
     "https://developer.microsoft.com/json-schemas/": true,
-    "https://biomejs.dev": true
+    "https://json-schema.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://raw.githubusercontent.com/devcontainers/spec/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://schemastore.azurewebsites.net/": true,
+    "https://www.schemastore.org/": true
   },
 
   "harper.dialect": "American",
@@ -365,10 +367,10 @@
 
   "[shellscript]": {
     "editor.defaultFormatter": "foxundermoon.shell-format",
+    "editor.detectIndentation": false,
     "editor.formatOnSave": true,
-    "editor.tabSize": 2,
     "editor.insertSpaces": true,
-    "editor.detectIndentation": false
+    "editor.tabSize": 2
   },
 
   "@azure.argTenant": "",
@@ -500,26 +502,56 @@
   "tsImportSorter.configuration.sortImportsBy": "paths",
   "tsImportSorter.configuration.groupRules": ["^node:", "^[@]", "^[.]"],
   "tsImportSorter.configuration.sortRules": {
-    "paths": ["_", "aA"],
-    "names": ["_", "aA"]
+    "names": ["_", "aA"],
+    "paths": ["_", "aA"]
   },
   "tsImportSorter.configuration.keepUnused": [".*"],
-
   "tsImportSorter.configuration.wrappingStyle": {
+    "ignoreComments": false,
     "maxBindingNamesPerLine": 0,
     "maxDefaultAndBindingNamesPerLine": 0,
     "maxExportNamesPerLine": 0,
-    "maxNamesPerWrappedLine": 0,
-    "ignoreComments": false
+    "maxNamesPerWrappedLine": 0
   },
-
   "tsImportSorter.configuration.emptyLinesBetweenGroups": 1,
   "tsImportSorter.configuration.emptyLinesAfterAllImports": 1,
-
   "tsImportSorter.configuration.removeLastSlashInPath": false,
   "tsImportSorter.configuration.removeLastIndexInPath": false,
-
   "tsImportSorter.configuration.development.enableDebug": false,
+
+  // json sorter
+  "sortJSON.contextMenu": {
+    "sortJSON": true,
+    "sortJSONAlphaNum": false,
+    "sortJSONAlphaNumReverse": false,
+    "sortJSONKeyLength": false,
+    "sortJSONKeyLengthReverse": false,
+    "sortJSONReverse": false,
+    "sortJSONType": false,
+    "sortJSONTypeReverse": false,
+    "sortJSONValues": false,
+    "sortJSONValuesReverse": false
+  },
+
+  "[jsonc]": {
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2
+  },
+
+  // Object sorter
+  "objectSortAlphabetical.enabled": true,
+  "objectSortAlphabetical.sortOnSave": true,
+  "objectSortAlphabetical.sortOrder": "asc",
+  "objectSortAlphabetical.caseSensitive": false,
+  "objectSortAlphabetical.enablePriorityKeys": false,
+  "objectSortAlphabetical.sortImports": false,
+  "objectSortAlphabetical.supportedLanguages": [
+    "javascript",
+    "typescript",
+    "javascriptreact",
+    "typescriptreact"
+  ],
 
   // CUSTOM CSS AND SCRIPTS SETTINGS FOR VSCODE
   "vscode_custom_css.imports": [
@@ -527,6 +559,7 @@
     "file:///home/omodudu/.VSC_customize/custom-script.js",
     "file:///home/omodudu/.VSC_customize/colors/colors.css"
   ],
+
   "claudeCode.preferredLocation": "panel",
   "workbench.settings.applyToAllProfiles": ["editor.indentSize"],
   "evenBetterToml.formatter.indentString": "2",

@@ -6425,3 +6425,15 @@ div.extension-list-item
 .agents-window-banner-eyebrow {
   color: var(--primary) !important;
 }
+
+.extension-editor
+  > .body
+  > .content
+  > .details
+  > .content-container
+  > .extension-pack-readme
+  > .extension-pack
+  > .header {
+  color: var(--primary) !important;
+  opacity: 0.81 !important;
+}
