@@ -336,7 +336,7 @@
 
   "editor.formatOnPaste": true,
   "editor.wrapOnEscapedLineFeeds": true,
-  "files.autoSave": "afterDelay",
+  "files.autoSave": "off",
   "github.copilot.nextEditSuggestions.enabled": true,
   "github.copilot.enable": {
     "*": false,
@@ -521,7 +521,7 @@
 
   // json sorter
   "sortJSON.contextMenu": {
-    "sortJSON": true,
+    // "sortJSON": true,
     "sortJSONAlphaNum": false,
     "sortJSONAlphaNumReverse": false,
     "sortJSONKeyLength": false,
@@ -534,7 +534,7 @@
   },
 
   "[jsonc]": {
-    "editor.formatOnSave": true,
+    "editor.formatOnSave": false,
     "editor.insertSpaces": true,
     "editor.tabSize": 2
   },
