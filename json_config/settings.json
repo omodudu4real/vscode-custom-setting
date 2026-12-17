@@ -80,7 +80,10 @@
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit",
     "source.fixAll.sortJSON": "explicit",
-    "source.organizeImports": "never"
+    "source.organizeImports": "never",
+    "source.action.useSortedKeys.biome": "explicit",
+    "source.action.useSortedInterfaceMembers.biome": "explicit",
+    "source.action.useSortedEnumMembers.biome": "explicit"
   },
 
   // BRACKETS & GUIDES Editor Settings
@@ -538,20 +541,6 @@
     "editor.insertSpaces": true,
     "editor.tabSize": 2
   },
-
-  // Object sorter
-  "objectSortAlphabetical.enabled": true,
-  "objectSortAlphabetical.sortOnSave": true,
-  "objectSortAlphabetical.sortOrder": "asc",
-  "objectSortAlphabetical.caseSensitive": false,
-  "objectSortAlphabetical.enablePriorityKeys": false,
-  "objectSortAlphabetical.sortImports": false,
-  "objectSortAlphabetical.supportedLanguages": [
-    "javascript",
-    "typescript",
-    "javascriptreact",
-    "typescriptreact"
-  ],
 
   // CUSTOM CSS AND SCRIPTS SETTINGS FOR VSCODE
   "vscode_custom_css.imports": [
