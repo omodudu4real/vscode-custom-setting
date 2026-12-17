@@ -493,7 +493,7 @@
   },
 
   // js/ts sorter setting
-  "tsImportSorter.configuration.autoFormat": "onSave",
+  "tsImportSorter.configuration.autoFormat": "off",
   "tsImportSorter.configuration.formatExports": true,
   "tsImportSorter.configuration.exclude": ["node_modules"],
   "tsImportSorter.configuration.excludeGlob": ["**/dist/**", "**/build/**"],
