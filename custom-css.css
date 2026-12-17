@@ -6439,8 +6439,12 @@ div.extension-list-item
 }
 
 .action-item.primary > .action-label {
-  border-radius: 0px 12px !important;
+  border-radius: 0px 8px !important;
   color: var(--primary) !important;
-  background: linear-gradient(135deg, #50516a 0%, #3c3d54 100%) !important;
-  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3) !important;
+  background-image: linear-gradient(
+    135deg,
+    #414858 0%,
+    #2c3342 100%
+  ) !important;
+  box-shadow: 0px 6px 24px rgba(0, 0, 0, 0.35) !important;
 }
