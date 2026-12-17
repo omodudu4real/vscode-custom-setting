@@ -899,6 +899,12 @@ div.notification-toast-container {
   border-radius: 0px 10px !important;
 }
 
+.monaco-editor .suggest-widget > .message {
+  padding-left: 50px !important;
+  margin-top: 5px !important;
+  color: var(--primary) !important;
+}
+
 div.notifications-list-container
   div.monaco-list[class*='list_id_'].mouse-support.selection-none {
   border-radius: 0px 46px !important;
