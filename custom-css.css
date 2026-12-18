@@ -6254,6 +6254,7 @@ div.extension-list-item
 div.monaco-dialog-box {
   border-radius: 0px 26px !important;
   padding: 10px !important;
+  --bw: 3px !important;
 }
 
 .agents-window-graphic-svg {
