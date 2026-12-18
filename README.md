@@ -228,7 +228,6 @@ Make it your own.
 - JS/TS import sorter
 - Sort JSON Object
 - Object Sort Alphabetical
-- SQL Formatter VSCode by Rene Saarsoo
 - prettier SQL VSCode
 - SQL Beautify
 
