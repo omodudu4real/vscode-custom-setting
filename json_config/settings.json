@@ -1,26 +1,4 @@
 {
-  "workbench.list.smoothScrolling": true,
-
-  // Point VS Code to your global Biome binary
-
-  "biome.lsp.bin": "/home/omodudu/.nvm/versions/node/v26.10.0/bin/biome",
-  "biome.enabled": true,
-  "biome.requireConfiguration": false,
-  "biome.css.linter.enabled": false,
-
-  "biome.configurationPath": "/home/omodudu/.config/biome/biome.json",
-
-  // FORMATTING
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "editor.formatOnType": true,
-
-  // Enables word wrap globally at the viewport boundary
-  "editor.wordWrap": "on",
-
-  // Highlight Disabled
-  "editor.occurrencesHighlight": "off",
-  "editor.selectionHighlight": false,
-
   // LANGUAGE FORMATTERS
   "[css]": {
     "biome.enabled": false,
@@ -36,6 +14,25 @@
   "[javascriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
+
+  "[jsonc]": {
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2
+  },
+
+  "[shellscript]": {
+    "editor.defaultFormatter": "foxundermoon.shell-format",
+    "editor.detectIndentation": false,
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2
+  },
+  // prettier sql formatter
+  "[sql]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
@@ -43,13 +40,75 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
 
-  // PRETTIER
-  "prettier.singleQuote": true,
-  "prettier.semi": true,
-  "prettier.trailingComma": "none",
-  "prettier.bracketSameLine": true,
-  "prettier.arrowParens": "avoid",
-  "prettier.jsxSingleQuote": true,
+  "@azure.argTenant": "",
+
+  // Biome
+  "biome.configurationPath": "/home/omodudu/.config/biome/biome.json",
+  "biome.css.linter.enabled": false,
+  "biome.enabled": true,
+
+  // Point VS Code to your global Biome binary
+
+  "biome.lsp.bin": "/home/omodudu/.nvm/versions/node/v26.10.0/bin/biome",
+  "biome.requireConfiguration": false,
+  "chat.unifiedAgentsBar.enabled": true,
+  "chat.viewSessions.orientation": "stacked",
+
+  "claudeCode.preferredLocation": "panel",
+
+  "custom_css_hot_reload.hotReloadMode": "onChange",
+
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "editor.codeActions.triggerOnFocusChange": true,
+
+  // Run ESLint + Prettier fixes on save
+  "editor.codeActionsOnSave": {
+    "source.action.useSortedEnumMembers.biome": "explicit",
+    "source.action.useSortedInterfaceMembers.biome": "explicit",
+    "source.action.useSortedKeys.biome": "explicit",
+    "source.fixAll.biome": "explicit",
+    "source.fixAll.eslint": "explicit",
+    "source.fixAll.sortJSON": "explicit",
+    "source.organizeImports": "never"
+  },
+  "editor.cursorBlinking": "expand",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorStyle": "line",
+
+  // CURSOR
+  "editor.cursorWidth": 4,
+
+  // FORMATTING
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.folding": true,
+
+  // EDITORS FONTS AND
+  "editor.fontFamily": "'Fira Code iScript'",
+  "editor.fontLigatures": true, // enable all ligatures available in Fira Code
+  "editor.fontSize": 17,
+  "editor.fontVariations": true, // allow stylistic alternates (needed for iScript italics)
+  "editor.fontWeight": "450",
+
+  "editor.formatOnPaste": true,
+
+  "editor.formatOnSave": true,
+  "editor.formatOnType": true,
+  "editor.glyphMargin": true,
+  "editor.guides.bracketPairs": false,
+  "editor.guides.highlightActiveBracketPair": false,
+  "editor.letterSpacing": 2,
+  "editor.lineHeight": 26,
+  "editor.lineNumbers": "on",
+  "editor.linkedEditing": true,
+
+  // BRACKETS & GUIDES Editor Settings
+  "editor.matchBrackets": "never",
+  "editor.minimap.enabled": false,
+
+  // Highlight Disabled
+  "editor.occurrencesHighlight": "off",
 
   "editor.quickSuggestions": {
     "comments": false,
@@ -57,118 +116,124 @@
     "strings": true
   },
 
-  // ESLINT
-  "eslint.validate": [
-    "javascript",
-    "javascriptreact",
-    "typescript",
-    "typescriptreact"
-  ],
-  "eslint.alwaysShowStatus": true,
-
-  // ES6
-  "es6-string-html.enable": true,
-  "es6-string-html.tag": ["html", "raw", "template"],
-
-  "es6-string-cc.enable": true,
-  "es6-string-css.tag": ["html", "style", "styled"],
-
-  "es6-string-javascript.enable": true,
-  "es6-string-javascript.tag": ["js", "javascript", "code"],
-
-  // Run ESLint + Prettier fixes on save
-  "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": "explicit",
-    "source.fixAll.sortJSON": "explicit",
-    "source.organizeImports": "never",
-    "source.action.useSortedKeys.biome": "explicit",
-    "source.action.useSortedInterfaceMembers.biome": "explicit",
-    "source.action.useSortedEnumMembers.biome": "explicit",
-    "source.fixAll.biome": "explicit"
-  },
-
-  "editor.formatOnSave": true,
-
-  // BRACKETS & GUIDES Editor Settings
-  "editor.matchBrackets": "never",
-  "editor.bracketPairColorization.enabled": true,
-  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
-  "editor.guides.bracketPairs": false,
-  "editor.guides.highlightActiveBracketPair": false,
-
-  // BRACKET COLORIZER (built-in, stable palette) Editor Settings
-  "workbench.colorCustomizations": {
-    "inlineparameters.annotationBackground": "#282A3600",
-    "inlineparameters.annotationForeground": "#7b82af",
-    "scrollbar.shadow": "#24292e00"
-  },
-
-  "editor.acceptSuggestionOnCommitCharacter": false,
-
-  "workbench.tree.indent": 20,
-
-  // EXPLORER AND GIT DECORATION
-  "explorer.compactFolders": false,
-  "explorer.decorations.badges": true,
-  "git.decorations.enabled": true,
-
-  // WINDOW SETTINGS
-  "window.zoomLevel": 0.2,
-
-  // EDITORS FONTS AND
-  "editor.fontFamily": "'Fira Code iScript'",
-  "editor.fontLigatures": true, // enable all ligatures available in Fira Code
-  "editor.fontVariations": true, // allow stylistic alternates (needed for iScript italics)
-  "editor.fontSize": 17,
-  "editor.fontWeight": "450",
-  "editor.lineHeight": 26,
-  "editor.letterSpacing": 2,
-  "editor.lineNumbers": "on",
-  "editor.folding": true,
-  "editor.glyphMargin": true,
-  "editor.unicodeHighlight.ambiguousCharacters": false,
-  "editor.unicodeHighlight.invisibleCharacters": false,
-  "editor.cursorStyle": "line",
-  "editor.stickyScroll.enabled": false,
-
-  // TERMINAL CONFIGURATION
-  "terminal.integrated.fontFamily": "Akaya Kanadaka",
-  "terminal.integrated.letterSpacing": 0.5,
-  "terminal.integrated.fontSize": 16,
-  "terminal.integrated.enableMultiLinePasteWarning": "never",
-  "terminal.integrated.cursorStyle": "line",
-  "terminal.integrated.cursorBlinking": true,
-  "terminal.integrated.gpuAcceleration": "off",
-
-  // CURSOR
-  "editor.cursorWidth": 4,
-  "editor.cursorBlinking": "expand",
-  "editor.cursorSmoothCaretAnimation": "on",
-
   // WHITESPACE
   "editor.renderWhitespace": "all",
-  "files.trimTrailingWhitespace": true,
-  "files.insertFinalNewline": true,
-  "files.autoSaveDelay": 10,
+  "editor.selectionHighlight": false,
 
-  // FILE ASSOCIATIONS
-  "files.associations": {
-    ".env*": "dotenv",
-    "*.css": "css",
-    "*.html": "html",
-    "*.js": "javascript",
-    "*.jsx": "javascriptreact",
-    "*.ts": "typescript",
-    "*.tsx": "typescriptreact",
-    "flake.lock": "json"
+  // Underline of the Object, struct, type, enums, class, and interface -- to enable new class name for proper customizing with custom css and js loader extension
+  "editor.semanticTokenColorCustomizations": {
+    "[Default Dark+]": {
+      // this will not work because i like my therem already so to fix it make sure the enabled is completely removed and use the theme you want inside of defualt dark+ i.e change it to the theme name instead of Default Dark+
+      "enabled": true,
+      "rules": {
+        "class": { "underline": true },
+        "enum": { "strikethrough": true },
+        "interface": { "underline": true },
+        "number": "#90A4AE",
+        "string": {
+          "foreground": "#90A4AE",
+          "italic": true
+        },
+        "struct": { "underline": true },
+        "type": { "strikethrough": true, "underline": true }
+      }
+    }
   },
+  "editor.snippetSuggestions": "top",
+  "editor.stickyScroll.enabled": false,
+  "editor.tabSize": 2,
 
-  // GIT
-  "git.openRepositoryInParentFolders": "always",
-  "gitlens.views.commits.showStashes": true,
+  // FONT STYLING IN DOCUMENT & TOKEN COLORS
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": "source",
+        "settings": {
+          "foreground": "#d4d4d4"
+        }
+      },
+      {
+        "scope": "storage.type.function.arrow",
+        "settings": {
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": "storage.type.function.js",
+        "settings": {
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": [
+          "comment",
+          "punctuation.definition.comment",
+          "comment.line.double-slash",
+          "comment.block"
+        ],
+        "settings": {
+          "fontStyle": "italic",
+          "foreground": "#008c7d"
+        }
+      },
+      {
+        "scope": [
+          "entity.name.type.class",
+          "keyword",
+          "storage.modifier",
+          "storage.type",
+          "support.class.builtin",
+          "keyword.control",
+          "constant.language",
+          "entity.other.attribute-name",
+          "entity.name.method",
+          "support.function",
+          "support.function.dom",
+          "support.variable.property.dom",
+          "variable.language.this"
+        ],
+        "settings": {
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": [
+          "support.function.builtin.js",
+          "support.function.dom.js",
+          "variable.other.property.js"
+        ],
+        "settings": {
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": ["entity.name.function.js"],
+        "settings": {
+          "fontStyle": ""
+        }
+      },
+      {
+        "scope": [
+          "invalid",
+          "keyword.operator",
+          "constant.numeric.css",
+          "keyword.other.unit.px.css",
+          "constant.numeric.decimal.js",
+          "constant.numeric.json"
+        ],
+        "settings": {
+          "fontStyle": ""
+        }
+      }
+    ]
+  },
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "editor.unicodeHighlight.invisibleCharacters": false,
 
-  // SECURITY
-  "security.workspace.trust.untrustedFiles": "open",
+  // Enables word wrap globally at the viewport boundary
+  "editor.wordWrap": "on",
+  "editor.wrapOnEscapedLineFeeds": true,
+  "editor.wrappingIndent": "none",
 
   // EMMET & HTML inside template literals
   "emmet.includeLanguages": {
@@ -178,34 +243,6 @@
     "typescriptreact": "html"
   },
   "emmet.triggerExpansionOnTab": true,
-
-  // TAILWIND
-  "tailwindCSS.experimental.classRegex": [
-    "tw`([^`]*)",
-    "cn\\(([^)]*)\\)",
-    "clsx\\(([^)]*)\\)",
-    "cva\\(([^)]*)\\)"
-  ],
-  "tailwindCSS.includeLanguages": {
-    "typescript": "javascript",
-    "typescriptreact": "javascript"
-  },
-
-  // JS / TS FORMATTING
-  "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets": true,
-
-  // LIVE SERVER
-  "liveServer.settings.donotShowInfoMsg": true,
-  "editor.minimap.enabled": false,
-  "editor.snippetSuggestions": "top",
-
-  "files.exclude": {
-    "**/.DS_Store": true,
-    "**/.git": false,
-    "**/.hg": true,
-    "**/.svn": true,
-    "**/Thumbs.db": true
-  },
 
   // Emoji Enabler:: emojisense
   "emojisense.languages": {
@@ -278,8 +315,8 @@
     "php": true,
 
     "plaintext": {
-      "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false
+      "emojiDecoratorsEnabled": false,
+      "markupCompletionsEnabled": false
     },
 
     "powershell": true,
@@ -323,27 +360,62 @@
     "yaml": true
   },
 
-  "json.schemaDownload.enable": false,
-  "liveServer.settings.donotVerifyTags": true,
-  "workbench.secondarySideBar.defaultVisibility": "visible",
+  "es6-string-cc.enable": true,
+  "es6-string-css.tag": ["html", "style", "styled"],
 
-  "symbols.hidesExplorerArrows": false,
-  "window.menuStyle": "custom",
-  "workbench.editorAssociations": {
-    "*.copilotmd": "vscode.markdown.preview.editor",
-    "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
-    "*.qrc": "default",
-    "*.svg": "default"
+  // ES6
+  "es6-string-html.enable": true,
+  "es6-string-html.tag": ["html", "raw", "template"],
+
+  "es6-string-javascript.enable": true,
+  "es6-string-javascript.tag": ["js", "javascript", "code"],
+  "eslint.alwaysShowStatus": true,
+
+  // ESLINT
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "evenBetterToml.formatter.alignComments": false,
+  "evenBetterToml.formatter.alignEntries": false,
+  "evenBetterToml.formatter.indentString": "2",
+
+  // EXPLORER AND GIT DECORATION
+  "explorer.compactFolders": false,
+
+  "explorer.confirmDelete": true,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.decorations.badges": true,
+
+  // FILE ASSOCIATIONS
+  "files.associations": {
+    ".env*": "dotenv",
+    "*.css": "css",
+    "*.html": "html",
+    "*.js": "javascript",
+    "*.jsx": "javascriptreact",
+    "*.ts": "typescript",
+    "*.tsx": "typescriptreact",
+    "flake.lock": "json"
   },
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 10,
 
-  "custom_css_hot_reload.hotReloadMode": "onChange",
-  "window.titleBarStyle": "native",
-  "workbench.editor.useModal": "off",
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/.git": false,
+    "**/.hg": true,
+    "**/.svn": true,
+    "**/Thumbs.db": true
+  },
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "git.decorations.enabled": true,
 
-  "editor.formatOnPaste": true,
-  "editor.wrapOnEscapedLineFeeds": true,
-  "files.autoSave": "off",
-  "github.copilot.nextEditSuggestions.enabled": true,
+  // GIT
+  "git.openRepositoryInParentFolders": "always",
   "github.copilot.enable": {
     "*": false,
     "css": false,
@@ -351,9 +423,22 @@
     "plaintext": false,
     "scminput": false
   },
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "gitlens.graph.details.location": "auto",
+  "gitlens.views.commits.showStashes": true,
+  "go.toolsManagement.autoUpdate": true,
 
-  "explorer.confirmDelete": true,
-  "explorer.confirmDragAndDrop": false,
+  "harper.dialect": "American",
+  "harper.linters.OrthographicConsistency": false,
+  "harper.linters.SentenceCapitalization": false,
+  "harper.linters.Spaces": false,
+  "harper.userDictPath": "/home/omodudu/.config/harper-ls/dictionary.txt",
+  "js/ts.experimental.useTsgo": true,
+
+  // JS / TS FORMATTING
+  "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets": true,
+
+  "json.schemaDownload.enable": false,
   "json.schemaDownload.trustedDomains": {
     "https://biomejs.dev": true,
     "https://developer.microsoft.com/json-schemas/": true,
@@ -365,164 +450,26 @@
     "https://www.schemastore.org/": true
   },
 
-  "harper.dialect": "American",
-  "harper.linters.Spaces": false,
-  "harper.linters.OrthographicConsistency": false,
-  "harper.linters.SentenceCapitalization": false,
-  "harper.userDictPath": "/home/omodudu/.config/harper-ls/dictionary.txt",
-
-  "[shellscript]": {
-    "editor.defaultFormatter": "foxundermoon.shell-format",
-    "editor.detectIndentation": false,
-    "editor.formatOnSave": true,
-    "editor.insertSpaces": true,
-    "editor.tabSize": 2
-  },
-
-  "@azure.argTenant": "",
-  "editor.linkedEditing": true,
-  "editor.codeActions.triggerOnFocusChange": true,
-  "go.toolsManagement.autoUpdate": true,
-  "js/ts.experimental.useTsgo": true,
-
-  // Guild Lines
-  "workbench.tree.renderIndentGuides": "always",
-  "workbench.productIconTheme": "fluent-icons",
-  "workbench.iconTheme": "symbols",
-  "workbench.colorTheme": "React Dev Theme (dark)",
+  // LIVE SERVER
+  "liveServer.settings.donotShowInfoMsg": true,
+  "liveServer.settings.donotVerifyTags": true,
   "notebook.defaultFormatter": "esbenp.prettier-vscode",
-  "evenBetterToml.formatter.alignComments": false,
-  "evenBetterToml.formatter.alignEntries": false,
+  "prettier.arrowParens": "avoid",
+  "prettier.bracketSameLine": true,
 
-  // Underline of the Object, struct, type, enums, class, and interface -- to enable new class name for proper customizing with custom css and js loader extension
-  "editor.semanticTokenColorCustomizations": {
-    "[Default Dark+]": {
-      // this will not work because i like my therem already so to fix it make sure the enabled is completely removed and use the theme you want inside of defualt dark+ i.e change it to the theme name instead of Default Dark+
-      "enabled": true,
-      "rules": {
-        "class": { "underline": true },
-        "interface": { "underline": true },
-        "enum": { "strikethrough": true },
-        "type": { "strikethrough": true, "underline": true },
-        "struct": { "underline": true },
-        "number": "#90A4AE",
-        "string": {
-          "foreground": "#90A4AE",
-          "italic": true
-        }
-      }
-    }
-  },
+  // Prettier
+  "prettier.configPath": "/home/omodudu/.config/prettier/prettierrc",
+  "prettier.jsxSingleQuote": true,
+  "prettier.resolveGlobalModules": true,
+  "prettier.semi": true,
 
-  // FONT STYLING IN DOCUMENT & TOKEN COLORS
-  "editor.tokenColorCustomizations": {
-    "textMateRules": [
-      {
-        "scope": "source",
-        "settings": {
-          "foreground": "#d4d4d4"
-        }
-      },
-      {
-        "scope": "storage.type.function.arrow",
-        "settings": {
-          "fontStyle": "italic"
-        }
-      },
-      {
-        "scope": "storage.type.function.js",
-        "settings": {
-          "fontStyle": "italic"
-        }
-      },
-      {
-        "scope": [
-          "comment",
-          "punctuation.definition.comment",
-          "comment.line.double-slash",
-          "comment.block"
-        ],
-        "settings": {
-          "foreground": "#008c7d",
-          "fontStyle": "italic"
-        }
-      },
-      {
-        "scope": [
-          "entity.name.type.class",
-          "keyword",
-          "storage.modifier",
-          "storage.type",
-          "support.class.builtin",
-          "keyword.control",
-          "constant.language",
-          "entity.other.attribute-name",
-          "entity.name.method",
-          "support.function",
-          "support.function.dom",
-          "support.variable.property.dom",
-          "variable.language.this"
-        ],
-        "settings": {
-          "fontStyle": "italic"
-        }
-      },
-      {
-        "scope": [
-          "support.function.builtin.js",
-          "support.function.dom.js",
-          "variable.other.property.js"
-        ],
-        "settings": {
-          "fontStyle": "italic"
-        }
-      },
-      {
-        "scope": ["entity.name.function.js"],
-        "settings": {
-          "fontStyle": ""
-        }
-      },
-      {
-        "scope": [
-          "invalid",
-          "keyword.operator",
-          "constant.numeric.css",
-          "keyword.other.unit.px.css",
-          "constant.numeric.decimal.js",
-          "constant.numeric.json"
-        ],
-        "settings": {
-          "fontStyle": ""
-        }
-      }
-    ]
-  },
+  // PRETTIER
+  "prettier.singleQuote": true,
+  "prettier.trailingComma": "none",
+  "redhat.telemetry.enabled": true,
 
-  // js/ts sorter setting
-  "tsImportSorter.configuration.autoFormat": "off",
-  "tsImportSorter.configuration.formatExports": true,
-  "tsImportSorter.configuration.exclude": ["node_modules"],
-  "tsImportSorter.configuration.excludeGlob": ["**/dist/**", "**/build/**"],
-  "tsImportSorter.configuration.sortImportsBy": "paths",
-  "tsImportSorter.configuration.groupRules": ["^node:", "^[@]", "^[.]"],
-  "tsImportSorter.configuration.sortRules": {
-    "names": ["_", "aA"],
-    "paths": ["_", "aA"]
-  },
-  "tsImportSorter.configuration.keepUnused": [".*"],
-  "tsImportSorter.configuration.wrappingStyle": {
-    "ignoreComments": false,
-    "maxBindingNamesPerLine": 0,
-    "maxDefaultAndBindingNamesPerLine": 0,
-    "maxExportNamesPerLine": 0,
-    "maxNamesPerWrappedLine": 0
-  },
-  "tsImportSorter.configuration.emptyLinesBetweenGroups": 1,
-  "tsImportSorter.configuration.emptyLinesAfterAllImports": 1,
-  "tsImportSorter.configuration.removeLastSlashInPath": false,
-  "tsImportSorter.configuration.removeLastIndexInPath": false,
-  "tsImportSorter.configuration.development.enableDebug": false,
+  // SECURITY
+  "security.workspace.trust.untrustedFiles": "open",
 
   // json sorter
   "sortJSON.contextMenu": {
@@ -538,10 +485,57 @@
     "sortJSONValuesReverse": false
   },
 
-  "[jsonc]": {
-    "editor.formatOnSave": true,
-    "editor.insertSpaces": true,
-    "editor.tabSize": 2
+  "symbols.hidesExplorerArrows": false,
+
+  // TAILWIND
+  "tailwindCSS.experimental.classRegex": [
+    "tw`([^`]*)",
+    "cn\\(([^)]*)\\)",
+    "clsx\\(([^)]*)\\)",
+    "cva\\(([^)]*)\\)"
+  ],
+  "tailwindCSS.includeLanguages": {
+    "typescript": "javascript",
+    "typescriptreact": "javascript"
+  },
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+
+  // TERMINAL CONFIGURATION
+  "terminal.integrated.fontFamily": "Akaya Kanadaka",
+  "terminal.integrated.fontSize": 16,
+  "terminal.integrated.gpuAcceleration": "off",
+  "terminal.integrated.initialHint": false,
+  "terminal.integrated.letterSpacing": 0.5,
+
+  // js/ts sorter setting
+  "tsImportSorter.configuration.autoFormat": "off",
+  "tsImportSorter.configuration.development.enableDebug": false,
+  "tsImportSorter.configuration.emptyLinesAfterAllImports": 1,
+  "tsImportSorter.configuration.emptyLinesBetweenGroups": 1,
+  "tsImportSorter.configuration.exclude": ["node_modules"],
+  "tsImportSorter.configuration.excludeGlob": ["**/dist/**", "**/build/**"],
+  "tsImportSorter.configuration.formatExports": true,
+  "tsImportSorter.configuration.groupRules": ["^node:", "^[@]", "^[.]"],
+  "tsImportSorter.configuration.keepUnused": [".*"],
+  "tsImportSorter.configuration.removeLastIndexInPath": false,
+  "tsImportSorter.configuration.removeLastSlashInPath": false,
+  "tsImportSorter.configuration.sortImportsBy": "paths",
+  "tsImportSorter.configuration.sortRules": {
+    "names": ["_", "aA"],
+    "paths": ["_", "aA"]
+  },
+  "tsImportSorter.configuration.wrappingStyle": {
+    "ignoreComments": false,
+    "maxBindingNamesPerLine": 0,
+    "maxDefaultAndBindingNamesPerLine": 0,
+    "maxExportNamesPerLine": 0,
+    "maxNamesPerWrappedLine": 0
+  },
+  "vs-kubernetes": {
+    "vscode-kubernetes.kubectl-path-linux": "/home/omodudu/.local/state/vs-kubernetes/tools/kubectl/kubectl",
+    "vscode-kubernetes.minikube-path-linux": "/home/omodudu/.local/state/vs-kubernetes/tools/minikube/linux-amd64/minikube"
   },
 
   // CUSTOM CSS AND SCRIPTS SETTINGS FOR VSCODE
@@ -550,20 +544,42 @@
     "file:///home/omodudu/.VSC_customize/custom-script.js",
     "file:///home/omodudu/.VSC_customize/colors/colors.css"
   ],
-
-  "claudeCode.preferredLocation": "panel",
-  "workbench.settings.applyToAllProfiles": ["editor.indentSize"],
-  "evenBetterToml.formatter.indentString": "2",
-  "editor.wrappingIndent": "none",
-  "editor.tabSize": 2,
   "vscode-pets.theme": "forest",
-  "chat.viewSessions.orientation": "stacked",
-  "gitlens.graph.details.location": "auto",
-  "chat.unifiedAgentsBar.enabled": true,
-  "redhat.telemetry.enabled": true,
-  "terminal.integrated.initialHint": false
+  "window.menuStyle": "custom",
+  "window.titleBarStyle": "native",
+
+  // WINDOW SETTINGS
+  "window.zoomLevel": 0.2,
+
+  // BRACKET COLORIZER (built-in, stable palette) Editor Settings
+  "workbench.colorCustomizations": {
+    "inlineparameters.annotationBackground": "#282A3600",
+    "inlineparameters.annotationForeground": "#7b82af",
+    "scrollbar.shadow": "#24292e00"
+  },
+  "workbench.colorTheme": "React Dev Theme (dark)",
+  "workbench.editor.useModal": "off",
+  "workbench.editorAssociations": {
+    "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.qrc": "default",
+    "*.svg": "default"
+  },
+  "workbench.iconTheme": "symbols",
+  "workbench.list.smoothScrolling": true,
+  "workbench.productIconTheme": "fluent-icons",
+  "workbench.secondarySideBar.defaultVisibility": "visible",
+  "workbench.settings.applyToAllProfiles": ["editor.indentSize"],
+
+  "workbench.tree.indent": 20,
+
+  // Guild Lines
+  "workbench.tree.renderIndentGuides": "always"
 
   // Commands for reference:
-  // sudo chown -R $(whoami) "$(which code)"
-  // sudo chown -R $(whoami) /usr/share/code
+  /* sudo chown -R $(whoami) "$(which code)"
+      sudo chown -R $(whoami) /usr/share/code
+  //  for prettier sql formatter
+   npm install -g prettier prettier-plugin-sql
+ */
 }

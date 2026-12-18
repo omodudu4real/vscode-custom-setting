@@ -1,0 +1,7 @@
+{
+  "keywordCase": "upper",
+  "language": "postgresql",
+  "plugins": [
+    "prettier-plugin-sql"
+  ]
+}

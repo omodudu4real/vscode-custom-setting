@@ -33,12 +33,7 @@
         }
       },
       "includes": [
-        "**/settings.json",
-        "**/tsconfig*.json",
-        "**/package.json",
-        "**/package-lock.json",
-        "**/.vscode/*.json",
-        "**/Code/User/*.json"
+        "**/tsconfig*.json"
       ]
     }
   ]
