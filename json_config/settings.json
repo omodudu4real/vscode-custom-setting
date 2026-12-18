@@ -28,10 +28,13 @@
     "editor.insertSpaces": true,
     "editor.tabSize": 2
   },
+
   // prettier sql formatter
   "[sql]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true
+    "editor.defaultFormatter": "ReneSaarsoo.sql-formatter-vsc",
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2
   },
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
@@ -378,6 +381,7 @@
     "typescript",
     "typescriptreact"
   ],
+
   "evenBetterToml.formatter.alignComments": false,
   "evenBetterToml.formatter.alignEntries": false,
   "evenBetterToml.formatter.indentString": "2",
@@ -458,13 +462,20 @@
   "prettier.bracketSameLine": true,
 
   // Prettier
-  "prettier.configPath": "/home/omodudu/.config/prettier/prettier.json",
+  // "prettier.configPath": "/home/omodudu/.config/prettier/prettier.json",
   "prettier.jsxSingleQuote": true,
   "prettier.resolveGlobalModules": true,
   "prettier.semi": true,
   "prettier.singleQuote": true,
   "prettier.trailingComma": "none",
   "redhat.telemetry.enabled": true,
+  "SQL-Formatter-VSCode.dataTypeCase": "upper",
+
+  // SQL
+  "SQL-Formatter-VSCode.dialect": "postgresql",
+  "SQL-Formatter-VSCode.functionCase": "upper",
+  "SQL-Formatter-VSCode.ignoreTabSettings": false,
+  "SQL-Formatter-VSCode.keywordCase": "upper",
 
   // SECURITY
   "security.workspace.trust.untrustedFiles": "open",
@@ -579,5 +590,10 @@
       sudo chown -R $(whoami) /usr/share/code
   //  for prettier sql formatter
    npm install -g prettier prettier-plugin-sql
+
+     "[sql]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
  */
 }
