@@ -3637,16 +3637,6 @@ div#monaco-dialog-message-detail.dialog-message-detail {
   color: var(--primary) !important;
 }
 
-div.monaco-dialog-box {
-  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
-  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
-  border-radius: 0px 26px !important;
-  border-top: 2px solid var(--primary) !important;
-  border-bottom: 2px solid var(--inverse_primary) !important;
-  border-left: 2px solid var(--primary) !important;
-  border-right: 2px solid var(--inverse_primary) !important;
-}
-
 div#monaco-dialog-icon.dialog-icon.codicon.codicon-loading.codicon-modifier-spin,
 div#monaco-dialog-icon.dialog-icon.codicon.codicon-loading.codicon-modifier-spin::before {
   color: var(--primary) !important;
@@ -6239,6 +6229,7 @@ div.viewpane-filter-controls
 div.header div.extension-icon,
 .agents-window-graphic-svg,
 .quick-input-widget,
+div.monaco-dialog-box,
 div.notification-toast-container,
 div.extension-list-item div.icon-container div.extension-icon img,
 div.extension-list-item
@@ -6258,6 +6249,11 @@ div.extension-list-item
       )
       border-box !important;
   animation: 23s animatedBorder linear infinite !important;
+}
+
+div.monaco-dialog-box {
+  border-radius: 0px 26px !important;
+  padding: 10px !important;
 }
 
 .agents-window-graphic-svg {

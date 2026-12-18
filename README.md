@@ -227,7 +227,9 @@ Make it your own.
 - Shell Formatter
 - JS/TS import sorter
 - Sort JSON Object
-- Object Sort Alphabetical by ozJSEY
+- Object Sort Alphabetical
+- SQL Formatter
+- prettier SQL VSCode
 
 ---
 
