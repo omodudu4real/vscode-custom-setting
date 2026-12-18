@@ -6251,10 +6251,14 @@ div.extension-list-item
   animation: 23s animatedBorder linear infinite !important;
 }
 
+.modern-ui .monaco-dialog-modal-block .dialog-shadow {
+  border-radius: 0px 30px !important;
+  background: transparent !important;
+}
+
 div.monaco-dialog-box {
-  border-radius: 0px 26px !important;
-  padding: 10px !important;
-  --bw: 3px !important;
+  padding: 16px !important;
+  border-radius: 0px 30px !important;
 }
 
 .agents-window-graphic-svg {
