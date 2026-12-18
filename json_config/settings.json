@@ -458,12 +458,10 @@
   "prettier.bracketSameLine": true,
 
   // Prettier
-  "prettier.configPath": "/home/omodudu/.config/prettier/prettierrc",
+  "prettier.configPath": "/home/omodudu/.config/prettier/prettier.json",
   "prettier.jsxSingleQuote": true,
   "prettier.resolveGlobalModules": true,
   "prettier.semi": true,
-
-  // PRETTIER
   "prettier.singleQuote": true,
   "prettier.trailingComma": "none",
   "redhat.telemetry.enabled": true,
