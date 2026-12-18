@@ -1,13 +1,15 @@
 {
-  "files": [
-    "*.json",
-    "*.jsonc"
-  ],
-  "options": {
-    "tabWidth": 2,
-    "useTabs": false
-  },
   "overrides": [
+    {
+      "files": [
+        "*.json",
+        "*.jsonc"
+      ],
+      "options": {
+        "tabWidth": 2,
+        "useTabs": false
+      }
+    },
     {
       "files": "*.sql",
       "options": {
@@ -17,6 +19,6 @@
     }
   ],
   "plugins": [
-    "prettier-plugin-sql"
+    "/home/omodudu/.nvm/versions/node/v26.10.0/lib/node_modules/prettier-plugin-sql/lib/index.js"
   ]
 }
