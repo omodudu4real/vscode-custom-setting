@@ -1,10 +1,7 @@
 {
   "overrides": [
     {
-      "files": [
-        "*.json",
-        "*.jsonc"
-      ],
+      "files": ["*.json", "*.jsonc"],
       "options": {
         "tabWidth": 2,
         "useTabs": false
@@ -13,6 +10,7 @@
     {
       "files": "*.sql",
       "options": {
+        "functionCase": "upper",
         "keywordCase": "upper",
         "language": "postgresql"
       }
