@@ -1,6 +1,21 @@
 {
-  "keywordCase": "upper",
-  "language": "postgresql",
+  "files": [
+    "*.json",
+    "*.jsonc"
+  ],
+  "options": {
+    "tabWidth": 2,
+    "useTabs": false
+  },
+  "overrides": [
+    {
+      "files": "*.sql",
+      "options": {
+        "keywordCase": "upper",
+        "language": "postgresql"
+      }
+    }
+  ],
   "plugins": [
     "prettier-plugin-sql"
   ]
