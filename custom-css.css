@@ -5773,7 +5773,8 @@ span.mtk16 {
 
 span.mtk3 {
   font-family: var(--mtk3Font) !important;
-  color: #d5e0e5 !important;
+  font-size: 18px !important;
+  color: #ffffff !important;
 }
 
 .monaco-editor.showUnused .squiggly-inline-unnecessary {
