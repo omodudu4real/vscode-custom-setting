@@ -10,4 +10,7 @@ const user = {
   name: 'John'
 };
 
-
+function yusuf(heL: yusuf): {
+  const boy = yusuf;
+  if (yusuf === mddksje)
+}
