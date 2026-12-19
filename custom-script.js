@@ -37,19 +37,19 @@ $$  \ /$$/ $$      \ $$ |      $$ |  $$ |$$ |  $$ |$$    |         $$ |      $$ 
 
 // This code checks for annoying "Code Installation Corrupt" notifications and prevents them from showing
 
-window.addEventListener('DOMContentLoaded', () => {
+window.addEventListener("DOMContentLoaded", () => {
   const myObservation = new MutationObserver(() => {
     document
-      .querySelectorAll('.notification-toast-container')
-      .forEach(element => {
-        const text = element.textContent || '';
+      .querySelectorAll(".notification-toast-container")
+      .forEach((element) => {
+        const text = element.textContent || "";
         const shouldHide =
           text.includes(
-            'Your Code installation appears to be corrupt. Please reinstall.'
+            "Your Code installation appears to be corrupt. Please reinstall.",
           ) || /VSCode Command Server started on port \d+\.?/.test(text);
 
         if (shouldHide) {
-          element.style.setProperty('display', 'none', 'important');
+          element.style.setProperty("display", "none", "important");
         }
       });
   });
@@ -57,17 +57,17 @@ window.addEventListener('DOMContentLoaded', () => {
   // Make sure to observe the target node (e.g., document.Body)
   myObservation.observe(document.body, {
     childList: true,
-    subtree: true
+    subtree: true,
   });
 });
 
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener("DOMContentLoaded", () => {
   // ✅ Use a counter to avoid endless retries
   let retryCount = 0;
   const maxRetries = 20; // ~10 seconds (20 * 500 milliseconds)
 
   const checkElement = setInterval(() => {
-    const commandDialog = document.querySelector('.quick-input-widget');
+    const commandDialog = document.querySelector(".quick-input-widget");
     if (commandDialog) {
       setupObserver(commandDialog);
       clearInterval(checkElement); // ✅ Stop interval once found
@@ -76,12 +76,12 @@ document.addEventListener('DOMContentLoaded', () => {
       if (retryCount >= maxRetries) {
         clearInterval(checkElement); // ✅ Prevent infinite console spam
         console.warn(
-          'Command dialog not found after max retries. Waiting for DOM changes...'
+          "Command dialog not found after max retries. Waiting for DOM changes...",
         );
 
         // ✅ Fallback: watch for late creation of .quick-input-widget
         const fallbackObserver = new MutationObserver(() => {
-          const lateDialog = document.querySelector('.quick-input-widget');
+          const lateDialog = document.querySelector(".quick-input-widget");
           if (lateDialog) {
             setupObserver(lateDialog);
             fallbackObserver.disconnect(); // Stop watching once found
@@ -89,10 +89,10 @@ document.addEventListener('DOMContentLoaded', () => {
         });
         fallbackObserver.observe(document.body, {
           childList: true,
-          subtree: true
+          subtree: true,
         });
       } else {
-        console.log('Command dialog not found yet. Retrying...');
+        console.log("Command dialog not found yet. Retrying...");
       }
     }
   }, 500);
@@ -100,18 +100,18 @@ document.addEventListener('DOMContentLoaded', () => {
   // Function: attach observer to watch show/hide state
   function setupObserver(commandDialog) {
     // Apply blur immediately if dialog is already visible
-    if (commandDialog.style.display !== 'none') {
+    if (commandDialog.style.display !== "none") {
       runMyScript();
     }
 
     // Watch for open/close changes via style attribute
-    const observer = new MutationObserver(mutations => {
-      mutations.forEach(mutation => {
+    const observer = new MutationObserver((mutations) => {
+      mutations.forEach((mutation) => {
         if (
-          mutation.type === 'attributes' &&
-          mutation.attributeName === 'style'
+          mutation.type === "attributes" &&
+          mutation.attributeName === "style"
         ) {
-          if (commandDialog.style.display === 'none') {
+          if (commandDialog.style.display === "none") {
             handleEscape();
           } else {
             runMyScript();
@@ -121,15 +121,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     observer.observe(commandDialog, { attributes: true });
-    console.log('✅ Command dialog observer attached.');
+    console.log("✅ Command dialog observer attached.");
   }
 
   // Key listener: Control+P / Cmd+P opens palette → run blur
-  document.addEventListener('keydown', event => {
-    if ((event.metaKey || event.ctrlKey) && event.key === 'p') {
+  document.addEventListener("keydown", (event) => {
+    if ((event.metaKey || event.ctrlKey) && event.key === "p") {
       event.preventDefault();
       runMyScript();
-    } else if (event.key === 'Escape' || event.key === 'Esc') {
+    } else if (event.key === "Escape" || event.key === "Esc") {
       event.preventDefault();
       handleEscape();
     }
@@ -137,30 +137,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Global Escape listener (capture phase, catches all Esc presses)
   document.addEventListener(
-    'keydown',
-    event => {
-      if (event.key === 'Escape' || event.key === 'Esc') {
+    "keydown",
+    (event) => {
+      if (event.key === "Escape" || event.key === "Esc") {
         handleEscape();
       }
     },
-    true
+    true,
   );
 
   // Function: adds blur overlay and hides widgets
   function runMyScript() {
-    const targetDiv = document.querySelector('.monaco-workbench');
+    const targetDiv = document.querySelector(".monaco-workbench");
     if (!targetDiv) return;
 
     // Remove existing blur overlay
-    const existingElement = document.getElementById('command-blur');
+    const existingElement = document.getElementById("command-blur");
     if (existingElement) {
       existingElement.remove();
     }
 
     // Create new blur overlay
-    const newElement = document.createElement('div');
-    newElement.setAttribute('id', 'command-blur');
-    newElement.addEventListener('click', () => {
+    const newElement = document.createElement("div");
+    newElement.setAttribute("id", "command-blur");
+    newElement.addEventListener("click", () => {
       newElement.remove();
     });
 
@@ -168,12 +168,12 @@ document.addEventListener('DOMContentLoaded', () => {
     targetDiv.appendChild(newElement);
 
     // Hide sticky widgets
-    const widgets = document.querySelectorAll('.sticky-widget');
-    widgets.forEach(widget => {
+    const widgets = document.querySelectorAll(".sticky-widget");
+    widgets.forEach((widget) => {
       widget.style.opacity = 0;
     });
 
-    const treeWidget = document.querySelector('.monaco-tree-sticky-container');
+    const treeWidget = document.querySelector(".monaco-tree-sticky-container");
     if (treeWidget) {
       treeWidget.style.opacity = 0;
     }
@@ -181,33 +181,33 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Function: removes blur overlay and restores widgets
   function handleEscape() {
-    const element = document.getElementById('command-blur');
+    const element = document.getElementById("command-blur");
     if (element) {
       element.click();
     }
 
     // Restore sticky widgets
-    const widgets = document.querySelectorAll('.sticky-widget');
-    widgets.forEach(widget => {
+    const widgets = document.querySelectorAll(".sticky-widget");
+    widgets.forEach((widget) => {
       widget.style.opacity = 1;
     });
 
-    const treeWidget = document.querySelector('.monaco-tree-sticky-container');
+    const treeWidget = document.querySelector(".monaco-tree-sticky-container");
 
     if (treeWidget) {
-      treeWidget.style.opacity = '1';
+      treeWidget.style.opacity = "1";
     }
   }
 });
 
 /* FOR DEBUGGING ALT + , */
 
-document.addEventListener('keydown', e => {
-  if (e.altKey && e.code === 'Comma') {
+document.addEventListener("keydown", (e) => {
+  if (e.altKey && e.code === "Comma") {
     e.preventDefault();
 
     const accountIcon = document.querySelector(
-      '.action-label.codicon.codicon-accounts-view-bar-icon[aria-label="Accounts"]'
+      '.action-label.codicon.codicon-accounts-view-bar-icon[aria-label="Accounts"]',
     );
     if (accountIcon) {
       accountIcon.click();
@@ -223,18 +223,18 @@ document.addEventListener('keydown', e => {
 this is done here because it's a lifecycle
 element so it get destroyed and reborn. */
 
-window.addEventListener('DOMContentLoaded', () => {
+window.addEventListener("DOMContentLoaded", () => {
   const rootObserver = new MutationObserver(() => {
-    const host = document.querySelector('.shadow-root-host');
+    const host = document.querySelector(".shadow-root-host");
     if (!host?.shadowRoot) {
       return;
     }
 
     const shadow = host.shadowRoot;
 
-    if (!shadow.querySelector('#custom-menu-style')) {
-      const style = document.createElement('style');
-      style.id = 'custom-menu-style';
+    if (!shadow.querySelector("#custom-menu-style")) {
+      const style = document.createElement("style");
+      style.id = "custom-menu-style";
       style.textContent = /* css */ `
         .monaco-menu {
           box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
@@ -312,21 +312,21 @@ window.addEventListener('DOMContentLoaded', () => {
 
   rootObserver.observe(document.body, {
     childList: true,
-    subtree: true
+    subtree: true,
   });
   ``;
 });
 
 /* command Palette */
 const commandPalette = new MutationObserver(() => {
-  const widget = document.querySelector('.quick-input-widget');
+  const widget = document.querySelector(".quick-input-widget");
 
   if (widget) {
-    console.log('Found!', widget);
+    console.log("Found!", widget);
   }
 });
 
 commandPalette.observe(document.body, {
   childList: true,
-  subtree: true
+  subtree: true,
 });
