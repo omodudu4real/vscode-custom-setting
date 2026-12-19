@@ -10,7 +10,8 @@
     {
       "files": "*.sql",
       "options": {
-        "functionCase": "upper",
+        "dataTypeCase": "upper",
+        "functionCase": "preserve",
         "keywordCase": "upper",
         "language": "postgresql"
       }
