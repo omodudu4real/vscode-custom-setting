@@ -300,6 +300,9 @@ p.showOnStartup
   > .open-in-agents-titlebar-widget-label {
   color: var(--primary) !important;
   font-family: var(--tagFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-workbench
@@ -400,6 +403,9 @@ ul div.empty-recent {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
   font-size: 18px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-workbench
@@ -418,6 +424,9 @@ div.step-description-container p span {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
   font-size: 18px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-workbench
@@ -518,6 +527,7 @@ div.setting-item-contents p {
 
 span.setting-item-label {
   color: var(--primary) !important;
+  opacity: 0.88 !important;
 }
 
 div.option-text {
@@ -527,6 +537,9 @@ div.option-text {
 .monaco-editor .marker-widget .descriptioncontainer .message {
   font-family: var(--favFont) !important;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .select-box-details-pane.border-top p {
@@ -536,6 +549,9 @@ div.option-text {
 div.hover-content {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .option-decorator-right {
@@ -546,7 +562,8 @@ div.hover-content {
 .monaco-select-box.setting-control-focus-target,
 .monaco-custom-toggle.codicon.codicon-check.setting-value-checkbox.setting-control-focus-target.checked::before,
 div.setting-item-control.select-container::after {
-  color: var(--secondary) !important;
+  color: var(--primary) !important;
+  opacity: 0.91 !important;
 }
 
 .monaco-custom-toggle.codicon.codicon-check.setting-value-checkbox.setting-control-focus-target.checked {
@@ -654,12 +671,19 @@ span.setting-item-category,
 span.setting-item-overrides.setting-indicator,
 div.setting-item-contents code,
 div.setting-item-contents span {
-  color: var(--secondary) !important;
+  color: var(--primary) !important;
 }
+
+.settings-editor>.settings-body .settings-tree-container .setting-item-contents .setting-item-category{
+  opacity: 1 !important;
+}
+
+
 
 div.setting-item-contents a {
   text-decoration: none !important;
-  color: var(--inverse_primary) !important;
+  color: var(--primary) !important;
+  opacity: 0.71 !important;
   margin-left: 4px;
   margin-right: 4px;
   padding-left: 4px;
@@ -779,11 +803,17 @@ div.monaco-editor.rename-box.preview div.rename-input-with-button {
   color: var(--primary) !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.rename-input-with-button input.rename-input {
   font-family: var(--favFont) !important;
   padding: 4px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.monaco-editor.rename-box.preview {
@@ -853,12 +883,18 @@ div.notification-list-item-message,
 div.notification-list-item-source {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 h2.feature__ttitle p,
 h2.feature__ttitle span {
   color: var(--primary) !important;
   font-family: var(--favFont);
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .codicon-gitlens-gitlens-inspect:before,
@@ -893,6 +929,9 @@ div.notification-toast-container {
   border-radius: 0px 19px !important;
   padding: 4px 8px !important;
   margin: 4px 5px 3px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-editor .suggest-widget .monaco-list .monaco-list-row.focused {
@@ -988,6 +1027,9 @@ div.hover-row.hover-row-with-copy div.marker.hover-contents div > span {
   .notification-list-item-buttons-container
   > .monaco-button {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 a.monaco-button.monaco-text-button,
@@ -1057,6 +1099,9 @@ span.details-label,
 div.monaco-tokenized-source {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.editor-widget.suggest-widget.visible,
@@ -1341,7 +1386,8 @@ div.replace-part
 span.monaco-icon-description-container
   span.label-description
   span.monaco-highlighted-label {
-  color: var(--inverse_primary) !important;
+  color: var(--primary) !important;
+  opacity: 0.68 !important;
 }
 
 div.editor-widget.find-widget.visible div.monaco-inputbox.idle.synthetic-focus {
@@ -1565,6 +1611,9 @@ div.badge-content {
   border-radius: 0px 7px !important;
   font-family: var(--favFont) !important;
   font-size: 11px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 li.action-item.icon.checked:hover .codicon::before {
@@ -1608,6 +1657,9 @@ li.action-item.icon.checked {
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   border-radius: 6px !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .modern-ui-tabs.monaco-workbench
@@ -1628,6 +1680,9 @@ li.action-item.icon.checked {
       .action-label.codicon
   ) {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .style-override
@@ -1716,6 +1771,9 @@ div.monaco-icon-label span.timeline-timestamp {
   font-family: var(--favFont) !important;
   font-size: 100% !important;
   color: var(--inverse_primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .rendered-markdown p:nth-child(4) span:first-child {
@@ -1742,6 +1800,9 @@ div.monaco-icon-label span.timeline-timestamp {
 .monaco-editor .contentWidgets .empty-editor-hint {
   font-family: var(--favFont) !important;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 /* Explorer empty input error  */
@@ -1844,6 +1905,9 @@ div.editor-widget.suggest-widget.shows-details.visible {
   background-image: linear-gradient(#3c3c52 0%, #2a2b29 100%) !important;
   border-radius: 0px 16px !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.1) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-editor .line-numbers:not(.line-numbers.active-line-number) {
@@ -1905,6 +1969,9 @@ span.mtk16.mtki {
 /* File Title Name */
 .monaco-highlighted-label {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-workbench
@@ -1918,11 +1985,17 @@ span.mtk16.mtki {
 span.mtk11 {
   font-family: var(--favFont) !important;
   font-size: 16px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 span.mtk19 {
   font-family: var(--favFont) !important;
   font-size: 16px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 /* Line Number */
@@ -1930,6 +2003,9 @@ span.mtk19 {
   font-family: var(--favFont) !important;
   font-size: 16px !important;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 /* Label name */
@@ -2002,6 +2078,9 @@ span.agent-status-icon span.codicon.codicon-circle-filled::before {
 .label-name a {
   font-family: var(--favFont) !important;
   font-size: 18px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 /* Profile */
@@ -2325,11 +2404,17 @@ h3.title {
   font-size: 15px !important;
   font-weight: 400 !important;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .explorer-item-edited {
   font-family: var(--favFont) !important;
   font-size: 18px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 /* Sidebar top shadow */
@@ -2352,6 +2437,9 @@ h3.title {
   font-size: 16px !important;
   text-transform: uppercase;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .search-label {
@@ -2366,14 +2454,23 @@ div.menubar-menu-button
     div.menubar-menu-title.toolbar-toggle-more.codicon.codicon-menubar-more
   ) {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.monaco-action-bar.vertical a.action-menu-item span.keybinding {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.monaco-action-bar.vertical a.action-menu-item span.action-label {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-editor
@@ -2477,6 +2574,9 @@ span.agent-status-label {
   font-size: 17px !important;
   color: var(--primary);
   text-align: center !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 span.agent-status-label::before {
@@ -2531,6 +2631,9 @@ div.quick-input-list-separator {
   font-family: var(--favFont) !important;
   font-size: 18px !important;
   margin-bottom: 16px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.editor-widget.suggest-widget.visible,
@@ -2698,6 +2801,9 @@ div.markdown-hover
   p {
   font-size: 16px !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.markdown-hover
@@ -2741,6 +2847,9 @@ div.markdown-hover
   div.rendered-markdown
   div.colorpicker-header {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.saturation-selection {
@@ -3216,12 +3325,18 @@ div.monaco-submenu.menubar-menu-items-holder.context-view.monaco-menu-container
     var(--secondary) 50%,
     var(--primary) 18%
   ) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .modern-ui.monaco-workbench .monaco-icon-label:after,
 .modern-ui.monaco-workbench .explorer-folders-view .explorer-item:after {
   font-family: var(--favFont) !important;
   font-size: 14px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.codicon.codicon-light-bulb,
@@ -3237,6 +3352,9 @@ div.lightBulbWidget.codicon.codicon-lightbulb-sparkle::before {
   font-family: var(--favFont) !important;
   font-size: 17px !important;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-switch {
@@ -3519,6 +3637,9 @@ div.inline-edits-view-gutter-indicator div.icon div[class-name="line-number"] {
   font-family: var(--favFont) !important;
   color: var(--primary) !important;
   border-radius: 0px 16px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.inline-edits-view-gutter-indicator div.icon {
@@ -3628,14 +3749,23 @@ div.view-lines.monaco-mouse-cursor-text[aria-hidden="true"]
   div.view-line
   span.mtk10 {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 span.mtk4 {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 span.mtk5 {
   font-family: var(--tagFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-custom-toggle.action-label.codicon.codicon-preferences-ai-results,
@@ -3829,6 +3959,9 @@ div.editor-instance div.details div.title span.preview {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
   outline: none !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.monaco-button-dropdown-separator div {
@@ -3894,6 +4027,9 @@ div.extension-list-item div.icon-container div.extension-icon img,
 
 .extension-list-item > .details > .description {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.monaco-scrollable-element div.monaco-list-rows {
@@ -4039,6 +4175,9 @@ a {
 .monaco-editor .parameter-hints-widget .code {
   font-family: var(--favFont) !important;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-workbench .codicon {
@@ -4271,6 +4410,9 @@ div.monaco-tl-contents.setting-item.setting-item-enum {
   .setting-list-include-exclude-widget
   .setting-list-value {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .settings-editor
@@ -4332,6 +4474,9 @@ div.chat-model-hover-cost-line span.chat-model-hover-cost-line-label {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
   outline: none !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 a.action-label.codicon.codicon-close::before {
@@ -4460,6 +4605,9 @@ div.update-indicator.prominent,
 .monaco-action-bar .update-indicator .indicator-label {
   font-family: var(--favFont) !important;
   font-size: 15px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-action-bar .update-indicator.prominent {
@@ -4496,6 +4644,9 @@ div.update-indicator.prominent,
 .update-tooltip .state-message {
   font-family: var(--favFont) !important;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.update-tooltip div.header div.title {
@@ -4510,6 +4661,9 @@ button.release-notes-button {
   font-family: var(--favFont) !important;
   outline: none !important;
   border-radius: 0px 16px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 button.action-button {
@@ -4523,6 +4677,9 @@ button.action-button {
   font-family: var(--favFont) !important;
   outline: none !important;
   border-radius: 0px 16px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .sponsor.clickable span {
@@ -4537,6 +4694,9 @@ button.action-button {
     var(--primary) 60%,
     var(--secondary) 20%
   ) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 div.product-info div.product-logo {
@@ -4557,7 +4717,6 @@ div.product-info div.product-logo {
   .part.statusbar
   > .items-container
   > .statusbar-item.warning-kind {
-  background-color: var() !important;
   border-radius: 0px 8px !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(
@@ -4826,6 +4985,9 @@ ul.actions-container li.action-item.focused a.action-label {
 .monaco-workbench > .notifications-toasts .codicon.codicon-error {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 /* import cost extension, GitLens style optional*/
@@ -4837,6 +4999,9 @@ ul.actions-container li.action-item.focused a.action-label {
   margin-left: 5em !important;
   border-radius: 0px 10px !important;
   padding: 2px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-hover .markdown-hover > .hover-contents:not(.code-hover-contents) {
@@ -4942,14 +5107,23 @@ div.time div.activation-time {
 .tiw-metadata-value {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 s .tiw-token-length {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .tiw-theme-selector {
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-workbench
@@ -5028,6 +5202,9 @@ div.view-lines.monaco-mouse-cursor-text
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
   font-size: 17px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 /* Tab style */
@@ -5352,6 +5529,9 @@ div.monaco-icon-label.file-icon.name-file-icon.css-ext-file-icon.ext-file-icon.c
 .ai-customization-management-editor .welcome-prompts-subtitle {
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .ai-customization-management-editor .welcome-prompts-section-label {
@@ -5367,6 +5547,9 @@ div.monaco-icon-label.file-icon.name-file-icon.css-ext-file-icon.ext-file-icon.c
 .ai-customization-management-editor .welcome-prompts-input-helper {
   font-family: var(--favFont) !important;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .monaco-workbench .codicon[class*="codicon-"] {
@@ -5400,12 +5583,18 @@ div.monaco-icon-label.file-icon.name-file-icon.css-ext-file-icon.ext-file-icon.c
     var(inverse_primary) 74%
   ) !important;
   font-size: 13px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .ai-customization-management-editor .editor-item-name {
   font-family: var(--favFont) !important;
   font-size: 17px !important;
   color: var(--primary) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .ai-customization-management-editor .mcp-detail-container .mcp-detail-header {
@@ -5472,6 +5661,9 @@ div.monaco-icon-label.file-icon.name-file-icon.css-ext-file-icon.ext-file-icon.c
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
   font-size: 13px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .plugin-list-widget .plugin-list-item-status.disabled {
@@ -5509,6 +5701,9 @@ div.monaco-icon-label.file-icon.name-file-icon.css-ext-file-icon.ext-file-icon.c
   font-family: var(--favFont) !important;
   color: var(--primary) !important;
   font-size: 13px !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .ai-customization-management-editor .section-list-item .section-count {
@@ -5524,6 +5719,9 @@ div.monaco-icon-label.file-icon.name-file-icon.css-ext-file-icon.ext-file-icon.c
     var(--inverse_primary) 70%
   ) !important;
   font-family: var(--favFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .mcp-list-widget .list-search-container .monaco-inputbox,
@@ -5562,6 +5760,9 @@ div.monaco-icon-label.file-icon.name-file-icon.css-ext-file-icon.ext-file-icon.c
   color: var(--primary) !important;
   font-family: var(--favFont) !important;
   font-size: 113% !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .plugin-list-widget .customization-home-row:hover {
@@ -5570,6 +5771,8 @@ div.monaco-icon-label.file-icon.name-file-icon.css-ext-file-icon.ext-file-icon.c
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c30 0%, #2a2d38 100%) !important;
 }
+
+
 
 .monaco-workbench .part.banner {
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
@@ -5736,6 +5939,8 @@ span.mtk1 {
   font-family: var(--favFont) !important;
   font-size: 15px !important;
   font-style: Italic !important;
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 span.mtk6.mtki,
@@ -5756,6 +5961,8 @@ span.mtk6 {
 span.mtk9 {
   font-family: var(--tagFont) !important;
   opacity: 0.78 !important;
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 span.mtk14,
@@ -5763,6 +5970,8 @@ span.mtk13,
 span.mtk7,
 span.mtk13.mtki {
   font-family: var(--favFont) !important;
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 span.mtk18,
@@ -5774,7 +5983,6 @@ span.mtk16 {
 span.mtk3 {
   font-family: var(--mtk3Font) !important;
   color: #ffffff !important;
-  /* font-size: 17px !important; */
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
@@ -6208,6 +6416,9 @@ div.context-view.monaco-component.bottom.left
   color: var(--primary) !important;
   opacity: 0.72 !important;
   font-family: var(--tagFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .customization-discovery-section.featured {
@@ -6444,6 +6655,9 @@ div.monaco-dialog-box {
   color: var(--primary) !important;
   opacity: 0.78 !important;
   font-family: var(--tagFont) !important;
+
+  font-variant-ligatures: normal !important;
+  letter-spacing: 0 !important;
 }
 
 .agents-window-banner-title,

@@ -12,5 +12,5 @@ const user = {
 
 function yusuf(heL: yusuf): {
   const boy = yusuf;
-  if (yusuf !== mddksje)
+  if (yusuf !== mmmmddddksje)
 }
