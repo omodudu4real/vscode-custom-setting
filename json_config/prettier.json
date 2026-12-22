@@ -1,10 +1,7 @@
 {
   "overrides": [
     {
-      "files": [
-        "*.json",
-        "*.jsonc"
-      ],
+      "files": ["*.json", "*.jsonc"],
       "options": {
         "tabWidth": 2,
         "useTabs": false
@@ -21,7 +18,7 @@
     }
   ],
   "plugins": [
-    "prettier-plugin-embed",
-    "/home/omodudu/.nvm/versions/node/v26.10.0/lib/node_modules/prettier-plugin-sql/lib/index.js"
+    "/home/omodudu/.nvm/versions/node/v26.10.0/lib/node_modules/prettier-plugin-sql/lib/index.js",
+    "/home/omodudu/.nvm/versions/node/v26.10.0/lib/node_modules/prettier-plugin-embed/dist/index.js"
   ]
 }

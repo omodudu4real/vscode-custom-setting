@@ -674,11 +674,13 @@ div.setting-item-contents span {
   color: var(--primary) !important;
 }
 
-.settings-editor>.settings-body .settings-tree-container .setting-item-contents .setting-item-category{
+.settings-editor
+  > .settings-body
+  .settings-tree-container
+  .setting-item-contents
+  .setting-item-category {
   opacity: 1 !important;
 }
-
-
 
 div.setting-item-contents a {
   text-decoration: none !important;
@@ -1969,7 +1971,6 @@ span.mtk16.mtki {
 /* File Title Name */
 .monaco-highlighted-label {
   font-family: var(--favFont) !important;
-
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
@@ -1985,7 +1986,6 @@ span.mtk16.mtki {
 span.mtk11 {
   font-family: var(--favFont) !important;
   font-size: 16px !important;
-
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
@@ -1993,7 +1993,6 @@ span.mtk11 {
 span.mtk19 {
   font-family: var(--favFont) !important;
   font-size: 17px !important;
-
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
@@ -2276,6 +2275,10 @@ div.simple-find-part.visible.visible-transition
 .mtk6 {
   font-family: var(--cursiveFont) !important;
   font-style: italic !important;
+}
+
+.mtk1.mtki {
+  font-size: 27px !important;
 }
 
 /* Italize Event Keyword */
@@ -4066,7 +4069,7 @@ div.monaco-scrollable-element div.monaco-list-rows {
 /* All Bracket levels */
 .monaco-editor [class*="bracket-highlighting-"] {
   font-weight: 600 !important;
-  font-size: 20px !important;
+  font-size: 25px !important;
   opacity: 0.95 !important;
   text-shadow: 0 0 7px currentColor !important;
 }
@@ -5772,8 +5775,6 @@ div.monaco-icon-label.file-icon.name-file-icon.css-ext-file-icon.ext-file-icon.c
   background-image: linear-gradient(#3c3c30 0%, #2a2d38 100%) !important;
 }
 
-
-
 .monaco-workbench .part.banner {
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
@@ -5891,6 +5892,10 @@ codicon-close-small:before {
   color: var(--primary) !important;
 }
 
+.codicon-close-small::before {
+  color: var(--primary) !important;
+}
+
 .monaco-dropdown > .dropdown-label {
   margin: 6px 6px 0px 0px !important;
 }
@@ -5937,8 +5942,7 @@ div.rendered-markdown ul li::marker {
 /* Span Code */
 span.mtk1 {
   font-family: var(--favFont) !important;
-  font-size: 17px !important;
-  /* font-style: Italic !important; */
+  font-size: 20px !important;
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
