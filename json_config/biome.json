@@ -19,7 +19,8 @@
         "noDescendingSpecificity": "off"
       },
       "suspicious": {
-        "noDebugger": "off"
+        "noDebugger": "off",
+        "noUselessEscapeInString": "off"
       }
     }
   },
@@ -32,9 +33,7 @@
           }
         }
       },
-      "includes": [
-        "**/tsconfig*.json"
-      ]
+      "includes": ["**/tsconfig*.json"]
     }
   ]
 }

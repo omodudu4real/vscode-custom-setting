@@ -1985,7 +1985,7 @@ span.mtk16.mtki {
 
 span.mtk11 {
   font-family: var(--favFont) !important;
-  font-size: 16px !important;
+  font-size: 18px !important;
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
@@ -2277,9 +2277,13 @@ div.simple-find-part.visible.visible-transition
   font-style: italic !important;
 }
 
-.mtk1.mtki {
-  font-size: 27px !important;
+.mtk10.mtki {
+  font-size: 18px !important;
 }
+
+/* .mtk11.mtki {
+  font-size: 20px !important;
+} */
 
 /* Italize Event Keyword */
 .mtk17 {
@@ -3752,21 +3756,18 @@ div.view-lines.monaco-mouse-cursor-text[aria-hidden="true"]
   div.view-line
   span.mtk10 {
   font-family: var(--favFont) !important;
-
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
 
 span.mtk4 {
   font-family: var(--favFont) !important;
-
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
 
 span.mtk5 {
   font-family: var(--tagFont) !important;
-
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
@@ -6693,6 +6694,21 @@ div.monaco-dialog-box {
   box-shadow: 0px 6px 24px rgba(0, 0, 0, 0.35) !important;
 }
 
+.monaco-select-box-dropdown-container
+  > .select-box-details-pane
+  > .select-box-description-markdown
+  code {
+  font-family: var(--tagFont) !important;
+  color: var(--primary) !important;
+  opacity: 0.78 !important;
+  background-image: linear-gradient(
+    135deg,
+    #454558 0%,
+    #343446 100%
+  ) !important;
+  box-shadow: 0px 6px 24px rgba(0, 0, 0, 0.35) !important;
+}
+
 .monaco-editor .detected-link {
   position: relative !important;
   text-decoration: none !important;
@@ -6714,4 +6730,9 @@ div.monaco-dialog-box {
     var(--inverse_primary) 100%
   ) !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Widen indentation spaces to match the guides */
+.monaco-editor .view-lines .view-line > span > span.mtk3:first-child {
+  word-spacing: 7.5px !important;
 }

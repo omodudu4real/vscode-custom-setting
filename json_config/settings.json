@@ -98,7 +98,11 @@
   "editor.formatOnType": true,
   "editor.glyphMargin": true,
   "editor.guides.bracketPairs": false,
+  "editor.guides.bracketPairsHorizontal": false,
   "editor.guides.highlightActiveBracketPair": false,
+  "editor.guides.highlightActiveIndentation": true,
+
+  "editor.guides.indentation": true,
   "editor.letterSpacing": 2,
   "editor.lineHeight": 26,
   "editor.lineNumbers": "on",
@@ -119,6 +123,7 @@
 
   // WHITESPACE
   "editor.renderWhitespace": "all",
+  "editor.rulers": [],
   "editor.selectionHighlight": false,
 
   // Underline of the Object, struct, type, enums, class, and interface -- to enable new class name for proper customizing with custom css and js loader extension
@@ -142,6 +147,8 @@
   },
   "editor.snippetSuggestions": "top",
   "editor.stickyScroll.enabled": false,
+
+  "editor.tabCompletion": "onlySnippets",
   "editor.tabSize": 2,
 
   // FONT STYLING IN DOCUMENT & TOKEN COLORS
@@ -544,7 +551,7 @@
     "file:///home/omodudu/.VSC_customize/custom-script.js",
     "file:///home/omodudu/.VSC_customize/colors/colors.css"
   ],
-  "vscode-pets.theme": "forest",
+
   "window.menuStyle": "custom",
   "window.titleBarStyle": "native",
 
@@ -576,7 +583,7 @@
   // Guild Lines
   "workbench.tree.renderIndentGuides": "always"
 
-  // Commands for reference:
+  // Commands for reference:e
   /* sudo chown -R $(whoami) "$(which code)"
       sudo chown -R $(whoami) /usr/share/code
   //  for prettier sql formatter
