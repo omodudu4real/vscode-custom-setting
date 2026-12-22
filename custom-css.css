@@ -1992,7 +1992,7 @@ span.mtk11 {
 
 span.mtk19 {
   font-family: var(--favFont) !important;
-  font-size: 16px !important;
+  font-size: 17px !important;
 
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
@@ -5937,8 +5937,8 @@ div.rendered-markdown ul li::marker {
 /* Span Code */
 span.mtk1 {
   font-family: var(--favFont) !important;
-  font-size: 15px !important;
-  font-style: Italic !important;
+  font-size: 17px !important;
+  /* font-style: Italic !important; */
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
@@ -5981,10 +5981,11 @@ span.mtk16 {
 }
 
 span.mtk3 {
-  font-family: var(--mtk3Font) !important;
+  font-family: var(--tagFont) !important;
   color: #ffffff !important;
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
+  font-size: 16px !important;
 }
 
 .monaco-editor.showUnused .squiggly-inline-unnecessary {
