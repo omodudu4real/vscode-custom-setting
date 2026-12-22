@@ -6692,3 +6692,26 @@ div.monaco-dialog-box {
   ) !important;
   box-shadow: 0px 6px 24px rgba(0, 0, 0, 0.35) !important;
 }
+
+.monaco-editor .detected-link {
+  position: relative !important;
+  text-decoration: none !important;
+  color: var(--primary) !important;
+}
+
+.monaco-editor .detected-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 2px;
+  border-radius: 99px !important ;
+  margin-left: 0px !important;
+  background-image: linear-gradient(
+    to right,
+    var(--primary) 38%,
+    var(--inverse_primary) 100%
+  ) !important;
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+}
