@@ -8,7 +8,7 @@
       }
     },
     {
-      "files": "*.sql",
+      "files": ["*.sql", "*.ts", "*.js"],
       "options": {
         "dataTypeCase": "upper",
         "functionCase": "preserve",
