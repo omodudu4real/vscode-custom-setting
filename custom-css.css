@@ -79,6 +79,22 @@ feel free to change the color in the
   }
 }
 
+.unified-send-button {
+  border-radius: 0px 8px !important;
+  font-family: var(--favFont) !important;
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+}
+
+/* Agent style */
+/* .monaco-workbench
+  .open-in-agents-titlebar-widget:not(.codicon-icons)
+  > .open-in-agents-titlebar-widget-icon {
+  background-image: none !important;
+  content: "\ec67" !important;
+  font-family: "codicon" !important;
+} */
+
 /* Welcome Page Styling */
 .monaco-workbench .part.editor > .content .gettingStartedContainer h1,
 .monaco-workbench .part.editor > .content .gettingStartedContainer h2 {
@@ -299,8 +315,7 @@ p.showOnStartup
   .open-in-agents-titlebar-widget
   > .open-in-agents-titlebar-widget-label {
   color: var(--primary) !important;
-  font-family: var(--tagFont) !important;
-
+  font-family: var(--favFont) !important;
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
