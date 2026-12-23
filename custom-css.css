@@ -1985,7 +1985,7 @@ span.mtk16.mtki {
 
 span.mtk11 {
   font-family: var(--favFont) !important;
-  font-size: 18px !important;
+  font-size: 20px !important;
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
@@ -2002,7 +2002,6 @@ span.mtk19 {
   font-family: var(--favFont) !important;
   font-size: 16px !important;
   color: var(--primary) !important;
-
   font-variant-ligatures: normal !important;
   letter-spacing: 0 !important;
 }
@@ -2277,14 +2276,20 @@ div.simple-find-part.visible.visible-transition
   font-style: italic !important;
 }
 
-.mtk10.mtki {
-  font-size: 18px !important;
+.mtk10.mtki,
+span.mtk10 {
+  font-size: 20px !important;
 }
 
 /* Italize Event Keyword */
 .mtk17 {
   font-family: var(--cursiveFont) !important;
   font-style: italic !important;
+  font-size: 20px !important;
+}
+
+span.mtk13 {
+  font-size: 18px !important;
 }
 
 /* Code canvas top shadow */
@@ -5975,6 +5980,12 @@ span.mtk13.mtki {
   letter-spacing: 0 !important;
 }
 
+span.mtk14,
+.mtk7,
+.mtk13.mtki {
+  font-size: 20px !important;
+}
+
 span.mtk18,
 span.mtk16 {
   font-family: var(--cursiveFont) !important;
@@ -6018,6 +6029,10 @@ span.mtk19.mtku.mtks,
 span.mtk6.mtki.mtku.mtks {
   text-decoration: none !important;
   position: relative !important;
+}
+
+.mtk19.mtki {
+  font-size: 18px !important;
 }
 
 span.mtk19.mtku::after,
