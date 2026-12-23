@@ -4066,7 +4066,7 @@ div.monaco-scrollable-element div.monaco-list-rows {
 /* All Bracket levels */
 .monaco-editor [class*="bracket-highlighting-"] {
   font-weight: 600 !important;
-  font-size: 25px !important;
+  font-size: 20px !important;
   opacity: 0.95 !important;
   text-shadow: 0 0 7px currentColor !important;
 }
