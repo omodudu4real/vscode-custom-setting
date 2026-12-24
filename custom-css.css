@@ -6169,6 +6169,11 @@ span.mtk3 {
   opacity: 0.529 !important;
 }
 
+span[class*="mtk"].squiggly-inline-unnecessary {
+  color: #ffffff !important;
+  opacity: 0.529 !important;
+}
+
 /* this will underline the !important css attribute in css,  function, const, let and symbols like the =, ===, ==, =>, <=, >= etc so for that i commented it out  */
 /* span.mtk16.mtki {
   position: relative !important;
