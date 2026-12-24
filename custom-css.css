@@ -64,6 +64,13 @@ feel free to change the color in the
   --ligatureFont: 'Fira Code';
   } */
 
+/* unicode-range:
+    U+0021-002F,             ! " # $ % & ' ( ) * + , - . /
+    U+003A-0040,           : ; < = > ? @
+    U+005B-0060,          [ \ ] ^ _ `
+    U+007B-007E;         { | } ~
+ */
+
 @import url("file:///home/omodudu/.VSC_customize/colors/colors.css");
 
 /* ---------- Animation definitions (defined once) ---------- */
@@ -77,6 +84,42 @@ feel free to change the color in the
   to {
     --angle: 360deg;
   }
+}
+
+/* Letters, numbers and everything else */
+@font-face {
+  font-family: "MixedFont";
+  src: local("Fira Code iScript");
+  /* url("/home/omodudu/.VSC_customize/fontsUsed/createedFont/OmoduduKanadakaVariantCode-Regular.ttf")
+      format("truetype"); */
+}
+
+/* Symbols only. Declared second, so it wins for these characters */
+@font-face {
+  font-family: "MixedFont";
+  src: local("Omodudu Kanadaka Variant Code");
+  /* url("/home/omodudu/.VSC_customize/fontsUsed/createedFont/OmoduduKanadakaVariantCode-Regular.ttf")
+      format("truetype"); */
+  unicode-range: U+0021-002F, U+003A-0040, U+005B-0060, U+007B-007E;
+  size-adjust: 111%;
+}
+
+/* Letters, numbers and everything else */
+@font-face {
+  font-family: "MixedFont_2";
+  src: local("Malthon DEMO");
+  /* url("/home/omodudu/.VSC_customize/fontsUsed/createedFont/OmoduduKanadakaVariantCode-Regular.ttf")
+      format("truetype"); */
+}
+
+/* Symbols only. Declared second, so it wins for these characters */
+@font-face {
+  font-family: "MixedFont_2";
+  src: local("Omodudu Kanadaka Variant Code");
+  /* url("/home/omodudu/.VSC_customize/fontsUsed/createedFont/OmoduduKanadakaVariantCode-Regular.ttf")
+      format("truetype"); */
+  unicode-range: U+0021-002F, U+003A-0040, U+005B-0060, U+007B-007E;
+  size-adjust: 111%;
 }
 
 .unified-send-button {
@@ -1994,7 +2037,9 @@ div.notification-list-item.expanded {
 /* Ligature Enabler */
 span.mtk16,
 span.mtk16.mtki {
-  font-family: var(--cursiveFont) !important;
+  /* font-family: var(--cursiveFont) !important; => */
+  font-family: "MixedFont", var(--cursiveFont) !important;
+  font-size: 18px !important;
 }
 
 /* File Title Name */
@@ -5980,14 +6025,13 @@ span.mtk1 {
 
 span.mtk6.mtki,
 span.mtk17,
-span.mtk16.mtki,
 span.mtk6 {
   font-size: 16px !important;
 }
 
 /* Code Comment Style */
 .mtk25 {
-  font-family: var(--commentFont) !important;
+  font-family: "MixedFont_2", var(--commentFont) !important;
   font-style: italic !important;
   color: var(--inverse_primary) !important;
   font-weight: bold !important;
@@ -6062,6 +6106,7 @@ span.mtk6.mtki.mtku.mtks {
 
 .mtk19.mtki {
   font-size: 18px !important;
+  font-style: normal !important;
 }
 
 span.mtk19.mtku::after,
