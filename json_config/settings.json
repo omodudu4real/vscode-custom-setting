@@ -6,7 +6,9 @@
       "source.fixAll.biome": "never",
       "source.organizeImports.biome": "never"
     },
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.maxTokenizationLineLength": 50000,
+    "editor.wordWrap": "off"
   },
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
@@ -110,6 +112,7 @@
 
   // BRACKETS & GUIDES Editor Settings
   "editor.matchBrackets": "never",
+
   "editor.minimap.enabled": false,
 
   // Highlight Disabled
@@ -237,9 +240,8 @@
   },
   "editor.unicodeHighlight.ambiguousCharacters": false,
   "editor.unicodeHighlight.invisibleCharacters": false,
-
-  // Enables word wrap globally at the viewport boundary
   "editor.wordWrap": "on",
+  "editor.wordWrapColumn": 180,
   "editor.wrapOnEscapedLineFeeds": true,
   "editor.wrappingIndent": "none",
 
