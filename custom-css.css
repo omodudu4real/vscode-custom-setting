@@ -226,7 +226,7 @@ feel free to change the color in the
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
   margin: 8px 8px 8px 0px !important;
-  border-radius: 0px 26px !important;
+  border-radius: 0px 16px !important;
   padding: 8px !important;
   border-top: 2px solid var(--primary) !important;
   border-bottom: 2px solid var(--inverse_primary) !important;
@@ -235,6 +235,12 @@ feel free to change the color in the
   display: block !important;
   width: fit-content !important;
   box-sizing: border-box !important;
+}
+
+.codicon-check:before {
+  top: -6px !important;
+  left: -6px !important;
+  position: relative !important;
 }
 
 .monaco-workbench
