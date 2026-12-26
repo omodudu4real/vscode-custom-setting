@@ -260,6 +260,10 @@ feel free to change the color in the
   color: color-mix(in srgb, var(--primary) 50%, var(--on_primary)) !important;
 }
 
+.monaco-workbench .simple-find-part.visible-transition {
+  top: 5px !important;
+}
+
 .monaco-workbench
   .part.editor
   > .content
@@ -2456,6 +2460,7 @@ span.codicon.codicon-terminal::before {
 div.simple-find-part.visible.visible-transition {
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  padding: 5px !important;
   border-radius: 0px 20px !important;
   color: var(--primary) !important;
   outline: none !important;
@@ -3515,7 +3520,7 @@ div.monaco-submenu.menubar-menu-items-holder.context-view.monaco-menu-container
 .monaco-workbench .simple-find-part .monaco-sash {
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
-  height: 28px !important;
+  height: 0px !important;
 }
 
 .monaco-inputbox > .ibwrapper {
