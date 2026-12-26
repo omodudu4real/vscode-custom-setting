@@ -7020,3 +7020,10 @@ span.mtk1.detected-link::before {
 .monaco-editor .view-lines .view-line > span > span.mtk25:first-child {
   word-spacing: 7.5px !important;
 }
+
+/* Add a little room between the guides and the code */
+.monaco-editor .view-lines,
+.monaco-editor .cursors-layer,
+.monaco-editor .view-overlays .cslr {
+  word-spacing: 7.5px !important;
+}
