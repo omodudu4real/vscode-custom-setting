@@ -1675,6 +1675,47 @@ a.action-label.codicon.codicon-settings-view-bar-icon::before {
   color: var(--primary) !important;
 }
 
+.modern-ui.modern-ui-connected-editor-tabs.monaco-workbench:not(
+    .agent-sessions-workbench
+  )
+  .pane-composite-part
+  > :is(.title, .header-or-footer)
+  > .composite-bar-container
+  > .composite-bar
+  > .monaco-action-bar
+  .action-item:not(.icon) {
+  border: 2px solid transparent !important;
+  border-radius: 10px 10px 0px 0px !important;
+  transition:
+    border-color 0.4s ease-in-out,
+    border-radius 0.4s ease-in-out !important;
+}
+
+.modern-ui.modern-ui-connected-editor-tabs.monaco-workbench:not(
+    .agent-sessions-workbench
+  )
+  .pane-composite-part
+  > :is(.title, .header-or-footer)
+  > .composite-bar-container
+  > .composite-bar
+  > .monaco-action-bar
+  .action-item.checked {
+  border: 2px solid var(--primary) !important;
+  border-bottom: none !important;
+  border-radius: 10px 10px 0px 0px !important;
+}
+
+div.monaco-action-bar
+  ul.actions-container
+  li.action-item.menu-entry.chat-customizations-action-item
+  a.action-label.codicon.codicon-extensions::before,
+div.monaco-dropdown
+  div.dropdown-label
+  a.action-label
+  span.codicon.codicon-agent-compact::before {
+  color: var(--primary) !important;
+}
+
 .modern-ui-tabs
   .pane-composite-part
   > :is(.title, .header-or-footer)
@@ -3075,11 +3116,15 @@ div.markers-panel-container div.message-box-container span {
   color: var(--primary) !important;
 }
 
+.modern-ui.modern-ui-connected-editor-tabs.monaco-workbench.floating-panels:not(
+    .agent-sessions-workbench
+  )
+  .pane-composite-part
+  > :is(.title:first-child, .header),
 div.composite.title.has-composite-bar.has-actions {
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
-  border-bottom: 5px solid var(--primary) !important;
-  border-radius: 10px 10px 36px 36px !important;
+  border-bottom: 3px solid var(--primary) !important;
 }
 
 /* Popups that comes from clicking Accounts or Settings or others popups */
@@ -3123,9 +3168,6 @@ span.codicon.codicon-close::before,
 
 div.menubar-menu-items-holder.monaco-menu-container
   div.monaco-scrollable-element {
-  /* background: transparent !important;
-  margin-left: 0 !important; */
-
   box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
   background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
   border-radius: 0px 26px !important;
@@ -3133,22 +3175,9 @@ div.menubar-menu-items-holder.monaco-menu-container
   border-bottom: 4px solid var(--inverse_primary) !important;
   border-left: 4px solid var(--primary) !important;
   border-right: 4px solid var(--inverse_primary) !important;
-  /* outline: 2px !important; */
   padding-bottom: 3px !important;
   color: var(--primary) !important;
 }
-
-/* li.action-item
-  div.monaco-submenu.menubar-menu-items-holder
-  context-view.monaco-menu-container
-  div.monaco-scrollable-element,
-li.action-item.focused
-  div.monaco-submenu.menubar-menu-items-holder.context-view.monaco-menu-container
-  div.monaco-scrollable-element {
-  background: transparent !important;
-  margin-left: 0px !important;
-  border: none !important;
-} */
 
 div.menubar-menu-items-holder.monaco-menu-container
   div.monaco-scrollable-element
@@ -4674,6 +4703,10 @@ a.action-label.codicon.codicon-close::before {
 div.monaco-icon-label.codicon-models-management-editor-label-icon.predefined-file-icon::before,
 .monaco-action-bar .action-item.disabled .action-label:not(.icon):before {
   color: var(--primary) !important;
+}
+
+.monaco-action-bar .action-item.disabled .action-label:not(.icon):before {
+  opacity: 0.67 !important;
 }
 
 .suggest-input-container {
