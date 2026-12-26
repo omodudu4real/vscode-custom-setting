@@ -2219,7 +2219,8 @@ a.label.name {
 
 /* Title Bar Menu Items */
 .menubar-menu-items-holder.monaco-menu-container a {
-  font-family: var(--cursiveFont) !important;
+  /* font-family: var(--cursiveFont) !important; => */
+  font-family: "MixedFont", var(--cursiveFont) !important;
   font-size: 14px !important;
   color: var(--primary) !important;
 }
@@ -2481,7 +2482,8 @@ div.simple-find-part.visible.visible-transition
 
 /* Italize New Keyword */
 .mtk6 {
-  font-family: var(--cursiveFont) !important;
+  /* font-family: var(--cursiveFont) !important; => */
+  font-family: "MixedFont", var(--cursiveFont) !important;
   font-style: italic !important;
 }
 
@@ -2492,7 +2494,8 @@ span.mtk10 {
 
 /* Italize Event Keyword */
 .mtk17 {
-  font-family: var(--cursiveFont) !important;
+  /* font-family: var(--cursiveFont) !important; => */
+  font-family: "MixedFont", var(--cursiveFont) !important;
   font-style: italic !important;
   font-size: 20px !important;
 }
@@ -6233,7 +6236,8 @@ span.mtk14,
 
 span.mtk18,
 span.mtk16 {
-  font-family: var(--cursiveFont) !important;
+  /* font-family: var(--cursiveFont) !important; => */
+  font-family: "MixedFont", var(--cursiveFont) !important;
   font-style: italic !important;
 }
 
