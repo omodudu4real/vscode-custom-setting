@@ -7,7 +7,6 @@
       "source.organizeImports.biome": "never"
     },
     "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.maxTokenizationLineLength": 50000,
     "editor.wordWrap": "off"
   },
   "[javascript]": {
@@ -16,7 +15,6 @@
   "[javascriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-
   "[jsonc]": {
     "editor.formatOnSave": true,
     "editor.insertSpaces": true,
@@ -51,7 +49,6 @@
   "biome.enabled": true,
 
   // Point VS Code to your global Biome binary
-
   "biome.lsp.bin": "/home/omodudu/.nvm/versions/node/v26.10.0/bin/biome",
   "biome.requireConfiguration": false,
   "chat.unifiedAgentsBar.enabled": true,
@@ -93,9 +90,7 @@
   "editor.fontSize": 17,
   "editor.fontVariations": true, // allow stylistic alternates (needed for iScript italics)
   "editor.fontWeight": "450",
-
   "editor.formatOnPaste": true,
-
   "editor.formatOnSave": true,
   "editor.formatOnType": true,
   "editor.glyphMargin": true,
@@ -103,7 +98,6 @@
   "editor.guides.bracketPairsHorizontal": false,
   "editor.guides.highlightActiveBracketPair": false,
   "editor.guides.highlightActiveIndentation": true,
-
   "editor.guides.indentation": true,
   "editor.letterSpacing": 2,
   "editor.lineHeight": 26,
@@ -148,9 +142,9 @@
       }
     }
   },
+
   "editor.snippetSuggestions": "top",
   "editor.stickyScroll.enabled": false,
-
   "editor.tabCompletion": "onlySnippets",
   "editor.tabSize": 2,
 
@@ -395,7 +389,6 @@
 
   // EXPLORER AND GIT DECORATION
   "explorer.compactFolders": false,
-
   "explorer.confirmDelete": true,
   "explorer.confirmDragAndDrop": false,
   "explorer.decorations.badges": true,
@@ -512,7 +505,7 @@
   "terminal.integrated.enableMultiLinePasteWarning": "never",
 
   // TERMINAL CONFIGURATION
-  "terminal.integrated.fontFamily": "Akaya Kanadaka",
+  "terminal.integrated.fontFamily": "Omodudu Kanadaka Variant Code",
   "terminal.integrated.fontSize": 16,
   "terminal.integrated.gpuAcceleration": "off",
   "terminal.integrated.initialHint": false,
