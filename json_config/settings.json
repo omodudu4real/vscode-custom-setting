@@ -486,6 +486,10 @@
     "sortJSONValues": false,
     "sortJSONValuesReverse": false
   },
+  "symbols.folders.associations": {
+    "error": "folder-red",
+    "errors": "folder-red"
+  },
 
   "symbols.hidesExplorerArrows": false,
 
@@ -568,12 +572,12 @@
     "*.qrc": "default",
     "*.svg": "default"
   },
+
   "workbench.iconTheme": "symbols",
   "workbench.list.smoothScrolling": true,
   "workbench.productIconTheme": "fluent-icons",
   "workbench.secondarySideBar.defaultVisibility": "visible",
   "workbench.settings.applyToAllProfiles": ["editor.indentSize"],
-
   "workbench.tree.indent": 20,
 
   // Guild Lines
