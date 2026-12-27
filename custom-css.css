@@ -6913,9 +6913,12 @@ div.monaco-dialog-box {
 }
 
 span.mtk25 {
+  /* font-family: var(--cursiveFont) !important; => */
   font-family: "MixedFont", var(--cursiveFont) !important;
+  font-size: 18px !important;
   position: relative !important;
   color: #977cdc !important;
+  font-style: italic !important;
 }
 
 .monaco-editor .detected-link {
@@ -6926,7 +6929,7 @@ span.mtk25 {
 
 span.mtk1.detected-link::before,
 .monaco-editor .detected-link:not(span.mtk1.detected-link)::before,
-span.mtk25 {
+span.mtk25::before {
   content: "";
   position: absolute;
   left: 0;
@@ -6946,7 +6949,8 @@ span.mtk1.detected-link::before {
   bottom: -3px;
 }
 
-.monaco-editor .detected-link:not(span.mtk1.detected-link)::before {
+.monaco-editor .detected-link:not(span.mtk1.detected-link)::before,
+span.mtk25::before {
   bottom: -5px;
 }
 
