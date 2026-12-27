@@ -2152,6 +2152,11 @@ span.mtk16.mtki {
   font-size: 18px !important;
 }
 
+span.mtk12{
+  font-family: var(--favFont) !important;
+  font-size: 18px !important;
+}
+
 /* File Title Name */
 .monaco-highlighted-label {
   font-family: var(--favFont) !important;
