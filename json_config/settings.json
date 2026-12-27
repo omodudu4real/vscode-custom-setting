@@ -154,6 +154,10 @@
   "editor.tokenColorCustomizations": {
     "textMateRules": [
       {
+        "scope": "meta.import string.quoted",
+        "settings": { "foreground": "#A3BE8C" }
+      },
+      {
         "scope": "source",
         "settings": {
           "foreground": "#d4d4d4"
