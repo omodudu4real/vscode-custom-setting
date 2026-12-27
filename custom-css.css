@@ -2152,9 +2152,9 @@ span.mtk16.mtki {
   font-size: 18px !important;
 }
 
-span.mtk12{
-  font-family: var(--favFont) !important;
-  font-size: 18px !important;
+span.mtk12 {
+  font-family: var(--tagFont) !important;
+  font-size: 20px !important;
 }
 
 /* File Title Name */
