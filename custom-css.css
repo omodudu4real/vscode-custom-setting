@@ -6950,13 +6950,14 @@ span.mtk1.detected-link::before {
 
 /* Widen indentation spaces to match the guides */
 .monaco-editor .view-lines .view-line > span > span.mtk3:first-child,
-.monaco-editor .view-lines .view-line > span > span.mtk25:first-child {
+.monaco-editor .view-lines .view-line > span > span.mtk25:first-child,
+.monaco-editor .view-lines .view-line > span > span.mtk25.mtki:first-child {
   word-spacing: 7.5px !important;
 }
 
-/* Add a little room between the guides and the code */
-.monaco-editor .view-lines,
-.monaco-editor .cursors-layer,
-.monaco-editor .view-overlays .cslr {
-  word-spacing: 7.5px !important;
+/* prettier tick customization */
+a.statusbar-item-label span.codicon.codicon-check-all::before {
+  top: 0px !important;
+  left: 0px !important;
+  position: relative !important;
 }

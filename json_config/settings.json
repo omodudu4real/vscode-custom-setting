@@ -84,6 +84,7 @@
 
   // FORMATTING
   "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.disableMonospaceOptimizations": true,
   "editor.folding": true,
 
   // EDITORS FONTS AND
@@ -102,6 +103,7 @@
   "editor.guides.highlightActiveIndentation": true,
   "editor.guides.indentation": true,
   "editor.letterSpacing": 2,
+
   "editor.lineHeight": 26,
   "editor.lineNumbers": "on",
   "editor.linkedEditing": true,
