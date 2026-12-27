@@ -237,12 +237,6 @@ feel free to change the color in the
   box-sizing: border-box !important;
 }
 
-.codicon-check:before {
-  top: -6px !important;
-  left: -6px !important;
-  position: relative !important;
-}
-
 .monaco-workbench
   .part.editor
   > .content
@@ -6144,7 +6138,7 @@ span.mtk6 {
 }
 
 /* Code Comment Style */
-.mtk25 {
+.mtk26.mtki {
   font-family: "MixedFont_2", var(--commentFont) !important;
   font-style: italic !important;
   color: var(--inverse_primary) !important;
@@ -6918,6 +6912,12 @@ div.monaco-dialog-box {
   box-shadow: 0px 6px 24px rgba(0, 0, 0, 0.35) !important;
 }
 
+span.mtk25 {
+  font-family: "MixedFont", var(--cursiveFont) !important;
+  position: relative !important;
+  color: #977cdc !important;
+}
+
 .monaco-editor .detected-link {
   position: relative !important;
   text-decoration: none !important;
@@ -6925,7 +6925,8 @@ div.monaco-dialog-box {
 }
 
 span.mtk1.detected-link::before,
-.monaco-editor .detected-link:not(span.mtk1.detected-link)::before {
+.monaco-editor .detected-link:not(span.mtk1.detected-link)::before,
+span.mtk25 {
   content: "";
   position: absolute;
   left: 0;
@@ -6951,14 +6952,12 @@ span.mtk1.detected-link::before {
 
 /* Widen indentation spaces to match the guides */
 .monaco-editor .view-lines .view-line > span > span.mtk3:first-child,
-.monaco-editor .view-lines .view-line > span > span.mtk25:first-child,
-.monaco-editor .view-lines .view-line > span > span.mtk25.mtki:first-child {
+.monaco-editor .view-lines .view-line > span > span.mtk26.mtki:first-child {
   word-spacing: 7.5px !important;
 }
 
-/* prettier tick customization */
-a.statusbar-item-label span.codicon.codicon-check-all::before {
-  top: 0px !important;
-  left: 0px !important;
+.monaco-custom-toggle.codicon.codicon-check.getting-started-checkbox.checked::before {
   position: relative !important;
+  top: -6px !important;
+  left: -6px !important;
 }
