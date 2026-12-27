@@ -6917,7 +6917,7 @@ span.mtk25 {
   font-family: "MixedFont", var(--cursiveFont) !important;
   font-size: 18px !important;
   position: relative !important;
-  color: #977cdc !important;
+  color: var(--primary) !important;
   font-style: italic !important;
 }
 
