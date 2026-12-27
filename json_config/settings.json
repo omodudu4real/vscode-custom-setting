@@ -51,6 +51,8 @@
   // Point VS Code to your global Biome binary
   "biome.lsp.bin": "/home/omodudu/.nvm/versions/node/v26.10.0/bin/biome",
   "biome.requireConfiguration": false,
+
+  "chat.disableAIFeatures": true,
   "chat.unifiedAgentsBar.enabled": true,
   "chat.viewSessions.orientation": "stacked",
 
@@ -400,10 +402,13 @@
     "*.html": "html",
     "*.js": "javascript",
     "*.jsx": "javascriptreact",
+    "*.mk": "makefile",
     "*.ts": "typescript",
     "*.tsx": "typescriptreact",
-    "flake.lock": "json"
+    "flake.lock": "json",
+    "Makefile.*": "makefile"
   },
+
   "files.autoSave": "afterDelay",
   "files.autoSaveDelay": 10,
 
@@ -457,6 +462,12 @@
   // LIVE SERVER
   "liveServer.settings.donotShowInfoMsg": true,
   "liveServer.settings.donotVerifyTags": true,
+  "mbake.configPath": "/home/omodudu/.config/mbake/bake.toml",
+
+  "mbake.executablePath": "/home/omodudu/.local/bin/mbake",
+  "mbake.formatOnSave": true,
+  "mbake.showDiff": false,
+  "mbake.verbose": false,
   "notebook.defaultFormatter": "esbenp.prettier-vscode",
   "prettier.arrowParens": "avoid",
   "prettier.bracketSameLine": true,
@@ -486,9 +497,42 @@
     "sortJSONValues": false,
     "sortJSONValuesReverse": false
   },
+
+  "symbols.files.associations": {
+    "*.json": "gear"
+  },
+
   "symbols.folders.associations": {
+    "__pycache__": "folder-gray",
+    "auth": "folder-lock",
+    "color": "folder-sass",
+    "colors": "folder-sass",
+    "constant": "folder-constants",
+    "constants": "folder-constants",
+    "createdFont": "folder-fonts",
     "error": "folder-red",
-    "errors": "folder-red"
+    "errors": "folder-red",
+    "favFont": "folder-fonts",
+    "fontsUsed": "folder-fonts",
+    "fontUsed": "folder-fonts",
+    "harper-ls": "folder-documents",
+    "json_config": "folder-config",
+    "lockscreen": "folder-lock",
+    "picture": "folder-images",
+    "pictures": "folder-images",
+    "po": "folder-i18n",
+    "pyc": "folder-gray",
+    "repo": "folder-database",
+    "repositories": "folder-database",
+    "schema": "folder-models",
+    "schemas": "folder-models",
+    "screenshot": "folder-images",
+    "screenshots": "folder-images",
+    "security": "folder-lock",
+    "text": "folder-documents",
+    "txt_config": "folder-documents",
+    "wack-sonoma-lockscreen": "folder-lock",
+    "webview-css": "folder-sass"
   },
 
   "symbols.hidesExplorerArrows": false,
