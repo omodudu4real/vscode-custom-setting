@@ -1681,20 +1681,6 @@ a.action-label.codicon.codicon-settings-view-bar-icon::before {
     border-radius 0.4s ease-in-out !important;
 }
 
-.modern-ui.modern-ui-connected-editor-tabs.monaco-workbench:not(
-    .agent-sessions-workbench
-  )
-  .pane-composite-part
-  > :is(.title, .header-or-footer)
-  > .composite-bar-container
-  > .composite-bar
-  > .monaco-action-bar
-  .action-item.checked {
-  border: 2px solid var(--primary) !important;
-  border-bottom: none !important;
-  border-radius: 10px 10px 0px 0px !important;
-}
-
 div.monaco-action-bar
   ul.actions-container
   li.action-item.menu-entry.chat-customizations-action-item
@@ -3099,17 +3085,6 @@ div.monaco-tl-contents.linematch a.plain.match span {
 
 div.markers-panel-container div.message-box-container span {
   color: var(--primary) !important;
-}
-
-.modern-ui.modern-ui-connected-editor-tabs.monaco-workbench.floating-panels:not(
-    .agent-sessions-workbench
-  )
-  .pane-composite-part
-  > :is(.title:first-child, .header),
-div.composite.title.has-composite-bar.has-actions {
-  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
-  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
-  border-bottom: 3px solid var(--primary) !important;
 }
 
 /* Popups that comes from clicking Accounts or Settings or others popups */
@@ -6964,4 +6939,29 @@ span.mtk25::before {
   position: relative !important;
   top: -6px !important;
   left: -6px !important;
+}
+
+.modern-ui.modern-ui-connected-editor-tabs.monaco-workbench.floating-panels:not(
+    .agent-sessions-workbench
+  )
+  .pane-composite-part
+  > :is(.title:first-child, .header),
+div.composite.title.has-composite-bar.has-actions {
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.45) !important;
+  background-image: linear-gradient(#3c3c50 0%, #2a2b38 100%) !important;
+  border-bottom: 3px solid var(--primary) !important;
+}
+
+.modern-ui.modern-ui-connected-editor-tabs.monaco-workbench:not(
+    .agent-sessions-workbench
+  )
+  .pane-composite-part
+  > :is(.title, .header-or-footer)
+  > .composite-bar-container
+  > .composite-bar
+  > .monaco-action-bar
+  .action-item.checked {
+  border: 2px solid var(--primary) !important;
+  border-bottom: none !important;
+  border-radius: 10px 10px 0px 0px !important;
 }
