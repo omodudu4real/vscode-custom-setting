@@ -433,7 +433,7 @@
     "(?<=\\b(?:SELECT|INSERT|UPDATE|DELETE|RETURNING)\\b[^`;]*)(\\b(?:role|status|name)\\b)": {
       "decorations": [
         {
-          "color": "#ffffff"
+          "color": ""
         }
       ],
       "filterLanguageRegex": "typescript"
@@ -471,7 +471,7 @@
     "(\\bRETURNING\\b)": {
       "decorations": [
         {
-          "color": "#77b7d7"
+          "color": ""
         }
       ],
       "filterLanguageRegex": "typescript"
