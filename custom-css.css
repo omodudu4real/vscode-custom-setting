@@ -94,23 +94,19 @@ feel free to change the color in the
    CUSTOM FONTS (letters and symbols)
    ====================================================================== */
 
-/* ===== MixedFont ===== */
-
-/* Letters, numbers and everything else */
+/* ========== MixedFont ========== */
 @font-face {
   font-family: 'MixedFont';
   src: local('Fira Code iScript');
 }
 
-/* Symbols only. Declared second, so it wins for these characters */
 @font-face {
   font-family: 'MixedFont';
+  font-style: italic !important;
   src: local('Omodudu Kanadaka Variant Code');
   unicode-range: U+0021-002F, U+003A-0040, U+005B-0060, U+007B-007E;
   size-adjust: 111%;
 }
-
-/* ===== MixedFont_2 ===== */
 
 /* Letters, numbers and everything else */
 @font-face {
@@ -121,14 +117,10 @@ feel free to change the color in the
 /* Symbols only. Declared second, so it wins for these characters */
 @font-face {
   font-family: 'MixedFont_2';
+  font-style: italic !important;
   src: local('Omodudu Kanadaka Variant Code');
   unicode-range: U+0021-002F, U+003A-0040, U+005B-0060, U+007B-007E;
   size-adjust: 111%;
-}
-
-/* Stop fake slanting. This must be outside @font-face */
-.monaco-editor .view-lines span {
-  font-synthesis-style: none !important;
 }
 
 /* ======================================================================
@@ -2459,7 +2451,7 @@ span.mtk10 {
   /* font-family: var(--cursiveFont) !important; => */
   font-family: 'MixedFont', var(--cursiveFont) !important;
   font-style: italic !important;
-  font-size: 20px !important;
+  font-size: 18px !important;
 }
 
 span.mtk20 {
@@ -6108,7 +6100,6 @@ span.mtk1 {
 }
 
 span.mtk6.mtki,
-span.mtk17,
 span.mtk6 {
   font-size: 16px !important;
 }
@@ -6902,7 +6893,7 @@ div.monaco-dialog-box {
 
 span.mtk25 {
   /* font-family: var(--cursiveFont) !important; => */
-  font-family: 'MixedFont', var(--cursiveFont) !important;
+  font-family: var(--favFont) !important;
   font-size: 18px !important;
   position: relative !important;
   color: var(--primary) !important;
@@ -6913,6 +6904,7 @@ span.mtk25 {
   position: relative !important;
   text-decoration: none !important;
   color: var(--primary) !important;
+  font-family: var(--favFont) !important;
 }
 
 span.mtk1.detected-link::before,
@@ -6934,7 +6926,7 @@ span.mtk25::before {
 }
 
 span.mtk1.detected-link::before {
-  bottom: -3px;
+  bottom: -4px;
 }
 
 .monaco-editor .detected-link:not(span.mtk1.detected-link)::before,
