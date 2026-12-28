@@ -94,40 +94,41 @@ feel free to change the color in the
    CUSTOM FONTS (letters and symbols)
    ====================================================================== */
 
+/* ===== MixedFont ===== */
+
 /* Letters, numbers and everything else */
 @font-face {
   font-family: 'MixedFont';
   src: local('Fira Code iScript');
-  /* url("/home/omodudu/.VSC_customize/fontsUsed/createedFont/OmoduduKanadakaVariantCode-Regular.ttf")
-      format("truetype"); */
 }
 
 /* Symbols only. Declared second, so it wins for these characters */
 @font-face {
   font-family: 'MixedFont';
   src: local('Omodudu Kanadaka Variant Code');
-  /* url("/home/omodudu/.VSC_customize/fontsUsed/createedFont/OmoduduKanadakaVariantCode-Regular.ttf")
-      format("truetype"); */
   unicode-range: U+0021-002F, U+003A-0040, U+005B-0060, U+007B-007E;
   size-adjust: 111%;
 }
+
+/* ===== MixedFont_2 ===== */
 
 /* Letters, numbers and everything else */
 @font-face {
   font-family: 'MixedFont_2';
   src: local('Malthon DEMO');
-  /* url("/home/omodudu/.VSC_customize/fontsUsed/createedFont/OmoduduKanadakaVariantCode-Regular.ttf")
-      format("truetype"); */
 }
 
 /* Symbols only. Declared second, so it wins for these characters */
 @font-face {
   font-family: 'MixedFont_2';
   src: local('Omodudu Kanadaka Variant Code');
-  /* url("/home/omodudu/.VSC_customize/fontsUsed/createedFont/OmoduduKanadakaVariantCode-Regular.ttf")
-      format("truetype"); */
   unicode-range: U+0021-002F, U+003A-0040, U+005B-0060, U+007B-007E;
   size-adjust: 111%;
+}
+
+/* Stop fake slanting. This must be outside @font-face */
+.monaco-editor .view-lines span {
+  font-synthesis-style: none !important;
 }
 
 /* ======================================================================
