@@ -433,9 +433,7 @@
     "(?<=\\b(?:SELECT|INSERT|UPDATE|DELETE|RETURNING)\\b[^`;]*)(\\b(?:role|status|name)\\b)": {
       "decorations": [
         {
-          "color": "#ffffff",
-          "fontFamily": "Akaya Kanadaka",
-          "fontStyle": "normal"
+          "color": "#ffffff"
         }
       ],
       "filterLanguageRegex": "typescript"
@@ -473,9 +471,7 @@
     "(\\bRETURNING\\b)": {
       "decorations": [
         {
-          "color": "#77b7d7",
-          "fontFamily": "Fira Code iScript",
-          "fontStyle": "italic"
+          "color": "#77b7d7"
         }
       ],
       "filterLanguageRegex": "typescript"
