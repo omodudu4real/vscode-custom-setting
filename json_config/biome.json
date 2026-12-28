@@ -35,5 +35,10 @@
       },
       "includes": ["**/tsconfig*.json"]
     }
-  ]
+  ],
+  "vcs": {
+    "clientKind": "git",
+    "enabled": true,
+    "useIgnoreFile": true
+  }
 }

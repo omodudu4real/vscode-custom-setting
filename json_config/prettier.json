@@ -20,5 +20,6 @@
   "plugins": [
     "/home/omodudu/.nvm/versions/node/v26.10.0/lib/node_modules/prettier-plugin-sql/lib/index.js",
     "/home/omodudu/.nvm/versions/node/v26.10.0/lib/node_modules/prettier-plugin-embed/dist/index.js"
-  ]
+  ],
+  "singleQuote": true
 }
