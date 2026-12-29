@@ -103,7 +103,7 @@ feel free to change the color in the
 @font-face {
   font-family: 'MixedFont';
   font-style: italic !important;
-  src: local('Omodudu Kanadaka Variant Code');
+  src: local('Omodudu iKanadaka Variant Code');
   unicode-range: U+0021-002F, U+003A-0040, U+005B-0060, U+007B-007E;
   size-adjust: 111%;
 }
@@ -118,7 +118,7 @@ feel free to change the color in the
 @font-face {
   font-family: 'MixedFont_2';
   font-style: italic !important;
-  src: local('Omodudu Kanadaka Variant Code');
+  src: local('Omodudu iKanadaka Variant Code');
   unicode-range: U+0021-002F, U+003A-0040, U+005B-0060, U+007B-007E;
   size-adjust: 111%;
 }
