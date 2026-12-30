@@ -1,0 +1,4 @@
+<schemalist><schema id="org.gnome.shell.extensions.emoji-pick" path="/org/gnome/shell/extensions/emoji-pick/">
+<key name="toggle" type="as"><default>['&lt;Super&gt;period']</default></key>
+<key name="recent" type="as"><default>[]</default></key>
+</schema></schemalist>
