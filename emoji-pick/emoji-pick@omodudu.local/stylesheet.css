@@ -17,3 +17,10 @@
   border-radius: 18px; color: #c8cbcc; }
 .ep-tab:hover { background-color: #343a3c; }
 .ep-tab:checked { background-color: #2c3c3a; color: #7fc8b8; }
+.emoji-pick .ep-scroll StScrollBar { min-width: 4px; padding: 6px 5px 6px 0; }
+.emoji-pick .ep-scroll StScrollBar StBin#trough { margin: 0; padding: 0; border: none;
+  background-color: transparent; }
+.emoji-pick .ep-scroll StScrollBar StButton#vhandle { min-width: 4px; margin: 0; border: none;
+  border-radius: 2px; background-color: #5f6466; }
+.emoji-pick .ep-scroll StScrollBar StButton#vhandle:hover,
+.emoji-pick .ep-scroll StScrollBar StButton#vhandle:active { background-color: #8b9092; }

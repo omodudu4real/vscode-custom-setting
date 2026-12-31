@@ -63,6 +63,7 @@ export default class EmojiPick extends Extension {
 
         this._entry = new St.Entry({style_class: 'ep-search', can_focus: true,
             primary_icon: new St.Icon({icon_name: 'edit-find-symbolic', icon_size: 16})});
+        this._entry.connect('secondary-icon-clicked', () => this._entry.set_text(''));
         this._entry.clutter_text.connect('text-changed', () => this._fill());
         box.add_child(this._entry);
 
@@ -131,13 +132,19 @@ export default class EmojiPick extends Extension {
         groups.forEach((chars, i) => {
             if (!chars.length)
                 return;
-            if (!q && i)
+            if (i)
                 this._queue.push({head: i});
             for (let n = 0; n < chars.length; n += COLS)
                 this._queue.push({row: chars.slice(n, n + COLS)});
         });
+        // Fit the height to the results, between the minimum and full size
+        const height = this._queue.reduce((sum, item) => sum + (item.row ? 61 : 35), 6);
+        this._scroll.set_style(`height: ${Math.max(145, Math.min(320, height))}px;`);
+        this._adjustment().value = 0;
+        this._entry.set_secondary_icon(q
+            ? new St.Icon({icon_name: 'edit-clear-symbolic', icon_size: 16}) : null);
         this._build(8);
-        this._select(0, !!q);       // no highlight until searching or using arrows
+        this._select(0, false);     // no highlight until the arrows are used
         this._markTab();
         this._idle = GLib.idle_add(GLib.PRIORITY_DEFAULT_IDLE, () => {
             this._build(3);
@@ -173,15 +180,14 @@ export default class EmojiPick extends Extension {
 
     // Keep the category currently in view marked in the bottom bar
     _markTab() {
-        let current = -1;
-        if (!this._entry.get_text().trim()) {
-            const top = this._adjustment().value;
-            current = this._settings.get_strv('recent').length ? 0 : 1;
-            this._heads.forEach((head, i) => {
-                if (top > 0 && head.get_allocation_box().y1 <= top + 2)
-                    current = i;
-            });
-        }
+        const top = this._adjustment().value;
+        const searching = !!this._entry.get_text().trim();
+        let current = !searching && this._settings.get_strv('recent').length
+            ? 0 : this._heads.findIndex(Boolean);
+        this._heads.forEach((head, i) => {
+            if (top > 0 && head.get_allocation_box().y1 <= top + 2)
+                current = i;
+        });
         this._tabs.forEach((tab, i) => i === current
             ? tab.add_style_pseudo_class('checked')
             : tab.remove_style_pseudo_class('checked'));

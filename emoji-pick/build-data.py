@@ -15,7 +15,7 @@ else:
 
 out = []
 for item in data.unpack():
-    codes = [c for c in item[0] if c]
+    codes = [c for c in item[0] if c and (len(item[0]) == 1 or not 0x1F3FB <= c <= 0x1F3FF)]
     char = "".join(map(chr, codes))
     if len(codes) == 1 and codes[0] < 0x1F000:
         char += "\ufe0f"
